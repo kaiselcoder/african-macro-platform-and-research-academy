@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Africa calendar</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:auto;max-width:40rem;padding:0 1rem;color:#12213f;background:#eef1f6}
+header{position:sticky;top:0;background:#eef1f6;padding:.5rem 0}
+div{display:grid;grid-template-columns:5.5rem 1fr 4rem 4rem;gap:.5rem;padding:.7rem 0;border-bottom:1px solid #c5ccda}
+.next{border-top:3px solid #1d5fb8}
+</style></head><body>
+<header><h1>Africa calendar</h1>
+<select id="f" aria-label="Country"><option value="">All countries</option><option>Ghana</option><option>Nigeria</option></select>
+<div><b>Date</b><b>Event</b><b>Actual</b><b>Prev.</b></div></header>
+<main id="list"></main>
+<script>
+const today=new Date().toISOString().slice(0,10);
+fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(all=>{
+const draw=()=>{
+const rows=all.filter(e=>!f.value||e.country===f.value);
+const next=rows.findIndex(e=>e.date>=today);
+list.innerHTML=rows.map((e,i)=>{
+const full=e.date.length===10;
+const d=new Date((full?e.date:e.date+"-01")+"T12:00:00").toLocaleDateString("en-GB",full?{day:"numeric",month:"short",year:"2-digit"}:{month:"short",year:"2-digit"});
+return `<div class="${i===next?"next":""}"><span>${d}</span><span><b>${e.country}</b><br>${e.event}</span><span>${e.actual}</span><span>${e.previous}</span></div>`}).join("");
+const n=list.querySelector(".next");
+if(n)scrollTo(0,n.offsetTop-document.querySelector("header").offsetHeight)};
+f.onchange=draw;draw()});
+</script></body></html>
