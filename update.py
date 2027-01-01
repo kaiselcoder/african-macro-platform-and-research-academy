@@ -54,18 +54,6 @@ def previous(country, event, before):
     return older[-1] if older else ""
 
 
-def ghana_inflation(text, d):
-    m = re.search(r"Headline inflation (?:rose|increased|declined|fell|eased) to (\d+(?:\.\d+)?) percent in (\w+)", text)
-    if not m:
-        return
-    name = f"Inflation ({m.group(2)[:3]})"
-    if any(x["country"] == "Ghana" and x["event"] == name and x["date"][:4] == str(d.year) for x in events):
-        return
-    older = [x for x in events if x["country"] == "Ghana" and x["event"].startswith("Inflation")]
-    events.append(dict(date=d.isoformat(), country="Ghana", event=name,
-                       actual=m.group(1) + "%", previous=older[-1]["actual"] if older else ""))
-
-
 readers = {"Ghana": (ghana_release, rate_from), "Nigeria": (nigeria_release, nigeria_rate)}
 
 for e in list(events):
@@ -87,8 +75,6 @@ for e in list(events):
         e["previous"] = previous(e["country"], e["event"], d)
     else:
         problems.append(e["country"] + " " + d)
-    if text and e["country"] == "Ghana":
-        ghana_inflation(text, day)
 
 def nigeria_inflation():
     r = requests.get("https://www.cbn.gov.ng/api/GetAllInflationRates",
@@ -108,6 +94,29 @@ try:
     nigeria_inflation()
 except Exception as err:
     problems.append(f"Nigeria inflation: {err}")
+
+def ghana_monthly():
+    t = requests.get("https://statsghana.gov.gh", timeout=30,
+                     headers={"User-Agent": "Mozilla/5.0"}).text
+    t = re.sub(r"<(script|style).*?</\1>", " ", t, flags=re.S)
+    t = " ".join(re.sub(r"<[^>]+>", " ", t).split())
+    m = re.search(r"CPI Inflation\(YoY\) (-?[\d.]+)% (\w+) (\d{4}) (\S)\s?([\d.]+) pp", t)
+    if not m:
+        raise ValueError("figure not found on page")
+    value, month, year, sign, change = m.groups()
+    name = f"Inflation ({month[:3]})"
+    recent = (today - dt.timedelta(days=200)).isoformat()
+    if any(x["country"] == "Ghana" and x["event"] == name and x["date"] >= recent for x in events):
+        return
+    step = float(change) * (1 if sign == "+" else -1)
+    events.append(dict(date=today.isoformat(), country="Ghana", event=name,
+                       actual=value + "%", previous=f"{float(value) - step:.1f}%"))
+
+
+try:
+    ghana_monthly()
+except Exception as err:
+    problems.append(f"Ghana inflation: {err}")
 
 events.sort(key=lambda x: x["date"])
 json.dump(events, open("data.json", "w"), indent=1)
