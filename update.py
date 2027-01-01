@@ -1,5 +1,7 @@
 import io, json, re, sys, datetime as dt
 import requests
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from pypdf import PdfReader
 
 events = json.load(open("data.json"))
@@ -76,17 +78,40 @@ for e in list(events):
     else:
         problems.append(e["country"] + " " + d)
 
+def release_date(country, value, month, year):
+    """Earliest news headline reporting this figure, else the release month only."""
+    m = dt.datetime.strptime(month[:3], "%b").month
+    start = dt.date(year + m // 12, m % 12 + 1, 1)
+    try:
+        r = requests.get("https://news.google.com/rss/search", timeout=30,
+                         params={"q": f"{country} inflation {value}% {month}"})
+        r.raise_for_status()
+        found = []
+        for item in ET.fromstring(r.content).iter("item"):
+            title = item.findtext("title", "")
+            day = parsedate_to_datetime(item.findtext("pubDate")).date()
+            if (country[:5].lower() in title.lower() and "inflation" in title.lower()
+                    and re.search(rf"(?<![\d.]){re.escape(value)}(?!\d|\.\d)", title)
+                    and start <= day <= start + dt.timedelta(days=30)):
+                found.append(day)
+        if found:
+            return min(found).isoformat()
+    except Exception as err:
+        print("date lookup:", err)
+    return start.isoformat()[:7]
+
+
 def nigeria_inflation():
     r = requests.get("https://www.cbn.gov.ng/api/GetAllInflationRates",
                      timeout=30, headers={"User-Agent": "Mozilla/5.0"})
     r.raise_for_status()
     rows = sorted(r.json(), key=lambda x: (x["tyear"], x["tmonth"]), reverse=True)
     new, old = rows[0], rows[1]
-    name = f"Inflation ({new['period'][:3]})"
+    name = f"Inflation ({new['period'][:3]} {new['tyear']})"
     recent = (today - dt.timedelta(days=200)).isoformat()
     if any(x["country"] == "Nigeria" and x["event"] == name and x["date"] >= recent for x in events):
         return
-    events.append(dict(date=today.isoformat(), country="Nigeria", event=name,
+    events.append(dict(date=release_date("Nigeria", new["allItemsYearOn"], new["period"].split()[0], int(new["tyear"])), country="Nigeria", event=name,
                        actual=new["allItemsYearOn"] + "%", previous=old["allItemsYearOn"] + "%"))
 
 
@@ -104,12 +129,12 @@ def ghana_monthly():
     if not m:
         raise ValueError("figure not found on page")
     value, month, year, sign, change = m.groups()
-    name = f"Inflation ({month[:3]})"
+    name = f"Inflation ({month[:3]} {year})"
     recent = (today - dt.timedelta(days=200)).isoformat()
     if any(x["country"] == "Ghana" and x["event"] == name and x["date"] >= recent for x in events):
         return
     step = float(change) * (1 if sign == "+" else -1)
-    events.append(dict(date=today.isoformat(), country="Ghana", event=name,
+    events.append(dict(date=release_date("Ghana", value, month, int(year)), country="Ghana", event=name,
                        actual=value + "%", previous=f"{float(value) - step:.1f}%"))
 
 
