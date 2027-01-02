@@ -1,4 +1,4 @@
-import io, json, re, subprocess, sys, time, datetime as dt
+import csv, io, json, re, subprocess, sys, time, datetime as dt
 import requests
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -268,6 +268,81 @@ def release_day():
     return due or kenya_month
 
 
+def nigeria_history():
+    r = requests.get("https://www.cbn.gov.ng/api/GetAllInflationRates",
+                     timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+    r.raise_for_status()
+    rows = sorted((x for x in r.json() if x["tyear"] >= 2000 and x["allItemsYearOn"]),
+                  key=lambda x: (x["tyear"], x["tmonth"]))
+    have = {x["event"] for x in events if x["country"] == "Nigeria"}
+    before = ""
+    for x in rows:
+        name = f"Inflation ({x['period'][:3]} {x['tyear']})"
+        value = x["allItemsYearOn"] + "%"
+        # dated by the month after the data month; the exact release day is not in the feed
+        y, m = x["tyear"] + x["tmonth"] // 12, x["tmonth"] % 12 + 1
+        if name not in have:
+            events.append(dict(date=f"{y}-{m:02d}", country="Nigeria", event=name,
+                               actual=value, previous=before))
+        before = value
+
+
+def add_past(date, country, event, actual, previous_value):
+    if not any(x["country"] == country and x["event"] == event and x["date"] == date for x in events) and not (
+            event.startswith("Inflation") and any(x["country"] == country and x["event"] == event for x in events)):
+        events.append(dict(date=date, country=country, event=event, actual=actual, previous=previous_value))
+
+
+def bis(flow, key):
+    r = requests.get(f"https://stats.bis.org/api/v2/data/dataflow/BIS/{flow}/1.0/{key}",
+                     params={"startPeriod": "2000-01", "format": "csv"}, timeout=90)
+    r.raise_for_status()
+    return [(x["TIME_PERIOD"], float(x["OBS_VALUE"])) for x in csv.DictReader(io.StringIO(r.text))
+            if x["OBS_VALUE"] not in ("", "NaN")]
+
+
+def sa_rate_history():
+    before = None
+    for day, value in bis("WS_CBPOL", "D.ZA"):
+        # later years are already on the page with announcement dates
+        if before is not None and value != before and day < "2025":
+            add_past(day, "South Africa", "Rate decision", f"{value:.2f}%", f"{before:.2f}%")
+        before = value
+
+
+def sa_inflation_history():
+    before = ""
+    for month, value in bis("WS_LONG_CPI", "M.ZA.771"):
+        y, m = int(month[:4]), int(month[5:7])
+        name = f"Inflation ({dt.date(y, m, 1):%b %Y})"
+        add_past(f"{y + m // 12}-{m % 12 + 1:02d}", "South Africa", name, f"{value:.1f}%", before)
+        before = f"{value:.1f}%"
+
+
+def yearly_inflation():
+    r = requests.get("https://api.worldbank.org/v2/country/GHA;NGA;KEN;ZAF/indicator/FP.CPI.TOTL.ZG",
+                     params={"date": "2000:2025", "format": "json", "per_page": 200}, timeout=90)
+    r.raise_for_status()
+    before = {}
+    for x in sorted(r.json()[1], key=lambda x: x["date"]):
+        if x["value"] is None:
+            continue
+        country, value = x["country"]["value"], f"{x['value']:.1f}%"
+        add_past(f"{x['date']}-12", country, f"Inflation ({x['date']} average)", value, before.get(country, ""))
+        before[country] = value
+
+
+def load_history():
+    # a source that fails is reported in the log and tried again on the next run
+    for job in (sa_rate_history, sa_inflation_history, yearly_inflation):
+        try:
+            count = len(events)
+            job()
+            print(job.__name__, "added", len(events) - count)
+        except Exception as err:
+            print("::warning::", job.__name__, err)
+
+
 def save_and_publish():
     events.sort(key=lambda x: x["date"])
     new = json.dumps(events, indent=1)
@@ -280,11 +355,12 @@ def save_and_publish():
         subprocess.run(["git"] + cmd)
 
 
+load_history()
 deadline = time.time() + 170 * 60
 while True:
     today = dt.date.today()
     problems.clear()
-    for check in (rate_decisions, nigeria_inflation, ghana_monthly, south_africa, kenya):
+    for check in (rate_decisions, nigeria_inflation, nigeria_history, ghana_monthly, south_africa, kenya):
         try:
             check()
         except Exception as err:
