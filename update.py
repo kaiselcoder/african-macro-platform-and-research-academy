@@ -332,9 +332,32 @@ def yearly_inflation():
         before[country] = value
 
 
+def imf_monthly():
+    r = requests.get("https://api.imf.org/external/sdmx/2.1/data/CPI/GHA+KEN+NGA+ZAF.CPI._T.YOY_PCH_PA_PT.M",
+                     params={"startPeriod": "2000"}, timeout=180)
+    r.raise_for_status()
+    names = {"GHA": "Ghana", "KEN": "Kenya", "NGA": "Nigeria", "ZAF": "South Africa"}
+    for series in ET.fromstring(r.content).iter():
+        if series.tag.split("}")[-1] != "Series":
+            continue
+        country = names.get(series.get("COUNTRY") or series.get("REF_AREA"))
+        if not country:
+            continue
+        before = ""
+        for obs in sorted(series, key=lambda o: o.get("TIME_PERIOD", "")):
+            period, raw = obs.get("TIME_PERIOD"), obs.get("OBS_VALUE")
+            if not period or not raw:
+                continue
+            y, m = int(period[:4]), int(period[-2:])
+            value = f"{float(raw):.1f}%"
+            add_past(f"{y + m // 12}-{m % 12 + 1:02d}", country,
+                     f"Inflation ({dt.date(y, m, 1):%b %Y})", value, before)
+            before = value
+
+
 def load_history():
     # a source that fails is reported in the log and tried again on the next run
-    for job in (sa_rate_history, sa_inflation_history, yearly_inflation):
+    for job in (nigeria_history, sa_rate_history, imf_monthly, sa_inflation_history, yearly_inflation):
         try:
             count = len(events)
             job()
