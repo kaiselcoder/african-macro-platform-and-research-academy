@@ -6,22 +6,49 @@ body{font-family:system-ui,sans-serif;margin:auto;max-width:40rem;padding:0 1rem
 header{position:sticky;top:0;background:#eef1f6;padding:.5rem 0}
 div{display:grid;grid-template-columns:5.5rem 1fr 4rem 4rem;gap:.5rem;padding:.7rem 0;border-bottom:1px solid #c5ccda}
 .next{border-top:3px solid #1d5fb8}
+#cd{color:#b3261e;font-weight:700;font-size:1.3rem;margin:.3rem 0}
 </style></head><body>
 <header><h1>Africa calendar</h1>
-<select id="f" aria-label="Country"><option value="">All countries</option><option>Ghana</option><option>Nigeria</option></select>
+<p id="cd" role="timer" hidden></p>
+<select id="f" aria-label="Country"><option value="">All countries</option><option>Ghana</option><option>Nigeria</option><option>Kenya</option><option>South Africa</option></select>
 <div><b>Date</b><b>Event</b><b>Actual</b><b>Prev.</b></div></header>
 <main id="list"></main>
 <script>
 const today=new Date().toISOString().slice(0,10);
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(all=>{
 const draw=()=>{
-const rows=all.filter(e=>!f.value||e.country===f.value);
+const rows=(data.length?data:all).filter(e=>!f.value||e.country===f.value);
 const next=rows.findIndex(e=>e.date>=today);
 list.innerHTML=rows.map((e,i)=>{
 const full=e.date.length===10;
 const d=new Date((full?e.date:e.date+"-01")+"T12:00:00").toLocaleDateString("en-GB",full?{day:"numeric",month:"short",year:"2-digit"}:{month:"short",year:"2-digit"});
-return `<div class="${i===next?"next":""}"><span>${d}</span><span><b>${e.country}</b><br>${e.event}</span><span>${e.actual}</span><span>${e.previous}</span></div>`}).join("");
+return `<div class="${i===next?"next":""}"><span>${d}<br><small>${typeof timeOf==="function"?timeOf(e):""}</small></span><span><b>${e.country}</b><br>${e.event}</span><span>${e.actual}</span><span>${e.previous}</span></div>`}).join("");
 const n=list.querySelector(".next");
 if(n)scrollTo(0,n.offsetTop-document.querySelector("header").offsetHeight)};
 f.onchange=draw;draw()});
-</script></body></html>
+</script><script>
+// Announcement times in GMT. Add a line only when the time is confirmed.
+const TIMES={"South Africa|Rate decision":"13:00","South Africa|Inflation":"08:00","Ghana|Inflation":"~10:00"};
+const kind=e=>e.event.startsWith("Inflation")?"Inflation":e.event;
+const timeOf=e=>e.time||TIMES[e.country+"|"+kind(e)]||"TBC";
+// Official publication dates from Stats SA and KNBS
+const SCHEDULE=[["2027-01-20","South Africa","Dec 2026"],["2027-02-17","South Africa","Jan 2027"],["2027-03-24","South Africa","Feb 2027"],
+["2027-01-29","Kenya","Jan 2027"],["2027-02-26","Kenya","Feb 2027"],["2027-03-31","Kenya","Mar 2027"],["2027-04-30","Kenya","Apr 2027"],["2027-05-31","Kenya","May 2027"],["2027-06-30","Kenya","Jun 2027"]]
+.map(([date,country,m])=>({date,country,event:`Inflation (${m})`,actual:"",previous:""}));
+const merge=j=>[...j,...SCHEDULE.filter(x=>!j.some(e=>e.country===x.country&&e.event===x.event))].sort((a,b)=>a.date.localeCompare(b.date));
+let data=[];
+const load=()=>fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>data=merge(j)).catch(()=>{});
+load().then(()=>f.onchange&&f.onchange());
+setInterval(()=>{
+const now=Date.now();
+const hit=data.map(e=>({e,t:timeOf(e)})).filter(x=>/^\d/.test(x.t)&&x.e.date.length===10&&!x.e.actual)
+.map(x=>({...x,left:Math.round((Date.parse(x.e.date+"T"+x.t+":00Z")-now)/1000)}))
+.find(x=>x.left<=300&&x.left>-3600);
+cd.hidden=!hit;
+if(!hit)return;
+const m=Math.floor(hit.left/60),sec=String(hit.left%60).padStart(2,"0");
+cd.textContent=`${hit.e.country} ${hit.e.event.toLowerCase()}: `+(hit.left>0?`${m}:${sec}`:"awaiting figure");
+if(hit.left<=0&&Math.floor(now/1000)%30===0)load().then(()=>f.onchange&&f.onchange());
+},1000);
+</script>
+</body></html>
