@@ -1,10 +1,8403 @@
 [
  {
+  "date": "2000-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2000)",
+  "actual": "12.3%",
+  "previous": ""
+ },
+ {
+  "date": "2000-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2000)",
+  "actual": "2.6%",
+  "previous": ""
+ },
+ {
+  "date": "2000-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2000)",
+  "actual": "16.5%",
+  "previous": "12.3%"
+ },
+ {
+  "date": "2000-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2000)",
+  "actual": "2.3%",
+  "previous": "2.6%"
+ },
+ {
+  "date": "2000-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2000)",
+  "actual": "19.9%",
+  "previous": "16.5%"
+ },
+ {
+  "date": "2000-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2000)",
+  "actual": "3.4%",
+  "previous": "2.3%"
+ },
+ {
+  "date": "2000-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2000)",
+  "actual": "23.4%",
+  "previous": "19.9%"
+ },
+ {
+  "date": "2000-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2000)",
+  "actual": "4.5%",
+  "previous": "3.4%"
+ },
+ {
+  "date": "2000-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2000)",
+  "actual": "34.0%",
+  "previous": "23.4%"
+ },
+ {
+  "date": "2000-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2000)",
+  "actual": "5.1%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2000-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2000)",
+  "actual": "39.1%",
+  "previous": "34.0%"
+ },
+ {
+  "date": "2000-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2000)",
+  "actual": "5.2%",
+  "previous": "5.1%"
+ },
+ {
+  "date": "2000-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2000)",
+  "actual": "46.1%",
+  "previous": "39.1%"
+ },
+ {
+  "date": "2000-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2000)",
+  "actual": "6.0%",
+  "previous": "5.2%"
+ },
+ {
+  "date": "2000-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2000)",
+  "actual": "52.5%",
+  "previous": "46.1%"
+ },
+ {
+  "date": "2000-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2000)",
+  "actual": "6.9%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2000-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2000)",
+  "actual": "57.9%",
+  "previous": "52.5%"
+ },
+ {
+  "date": "2000-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2000)",
+  "actual": "6.9%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2000-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2000)",
+  "actual": "60.2%",
+  "previous": "57.9%"
+ },
+ {
+  "date": "2000-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2000)",
+  "actual": "7.0%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2000-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2000)",
+  "actual": "58.2%",
+  "previous": "60.2%"
+ },
+ {
+  "date": "2000-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2000)",
+  "actual": "7.0%",
+  "previous": "7.0%"
+ },
+ {
+  "date": "2000-12",
+  "country": "Ghana",
+  "event": "Inflation (2000 average)",
+  "actual": "40.2%",
+  "previous": ""
+ },
+ {
+  "date": "2000-12",
+  "country": "Kenya",
+  "event": "Inflation (2000 average)",
+  "actual": "10.0%",
+  "previous": ""
+ },
+ {
+  "date": "2000-12",
+  "country": "Nigeria",
+  "event": "Inflation (2000 average)",
+  "actual": "6.9%",
+  "previous": ""
+ },
+ {
+  "date": "2000-12",
+  "country": "South Africa",
+  "event": "Inflation (2000 average)",
+  "actual": "5.3%",
+  "previous": ""
+ },
+ {
+  "date": "2001-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2000)",
+  "actual": "62.2%",
+  "previous": "58.2%"
+ },
+ {
+  "date": "2001-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2000)",
+  "actual": "7.0%",
+  "previous": "7.0%"
+ },
+ {
+  "date": "2001-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2001)",
+  "actual": "59.5%",
+  "previous": "62.2%"
+ },
+ {
+  "date": "2001-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2001)",
+  "actual": "7.1%",
+  "previous": "7.0%"
+ },
+ {
+  "date": "2001-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2001)",
+  "actual": "60.7%",
+  "previous": "59.5%"
+ },
+ {
+  "date": "2001-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2001)",
+  "actual": "7.8%",
+  "previous": "7.1%"
+ },
+ {
+  "date": "2001-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2001)",
+  "actual": "63.0%",
+  "previous": "60.7%"
+ },
+ {
+  "date": "2001-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2001)",
+  "actual": "7.4%",
+  "previous": "7.8%"
+ },
+ {
+  "date": "2001-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2001)",
+  "actual": "59.6%",
+  "previous": "63.0%"
+ },
+ {
+  "date": "2001-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2001)",
+  "actual": "6.5%",
+  "previous": "7.4%"
+ },
+ {
+  "date": "2001-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2001)",
+  "actual": "53.7%",
+  "previous": "59.6%"
+ },
+ {
+  "date": "2001-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2001)",
+  "actual": "6.4%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2001-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2001)",
+  "actual": "48.1%",
+  "previous": "53.7%"
+ },
+ {
+  "date": "2001-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2001)",
+  "actual": "6.3%",
+  "previous": "6.4%"
+ },
+ {
+  "date": "2001-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2001)",
+  "actual": "43.1%",
+  "previous": "48.1%"
+ },
+ {
+  "date": "2001-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2001)",
+  "actual": "5.3%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2001-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2001)",
+  "actual": "33.9%",
+  "previous": "43.1%"
+ },
+ {
+  "date": "2001-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2001)",
+  "actual": "4.6%",
+  "previous": "5.3%"
+ },
+ {
+  "date": "2001-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2001)",
+  "actual": "27.9%",
+  "previous": "33.9%"
+ },
+ {
+  "date": "2001-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2001)",
+  "actual": "4.4%",
+  "previous": "4.6%"
+ },
+ {
+  "date": "2001-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2001)",
+  "actual": "26.5%",
+  "previous": "27.9%"
+ },
+ {
+  "date": "2001-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2001)",
+  "actual": "4.0%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2001-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2001)",
+  "actual": "24.9%",
+  "previous": "26.5%"
+ },
+ {
+  "date": "2001-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2001)",
+  "actual": "4.3%",
+  "previous": "4.0%"
+ },
+ {
+  "date": "2001-12",
+  "country": "Ghana",
+  "event": "Inflation (2001 average)",
+  "actual": "41.5%",
+  "previous": "40.2%"
+ },
+ {
+  "date": "2001-12",
+  "country": "Kenya",
+  "event": "Inflation (2001 average)",
+  "actual": "5.7%",
+  "previous": "10.0%"
+ },
+ {
+  "date": "2001-12",
+  "country": "Nigeria",
+  "event": "Inflation (2001 average)",
+  "actual": "18.9%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2001-12",
+  "country": "South Africa",
+  "event": "Inflation (2001 average)",
+  "actual": "5.7%",
+  "previous": "5.3%"
+ },
+ {
+  "date": "2002-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2001)",
+  "actual": "20.9%",
+  "previous": "24.9%"
+ },
+ {
+  "date": "2002-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2001)",
+  "actual": "4.6%",
+  "previous": "4.3%"
+ },
+ {
+  "date": "2002-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2002)",
+  "actual": "19.6%",
+  "previous": "20.9%"
+ },
+ {
+  "date": "2002-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2002)",
+  "actual": "5.0%",
+  "previous": "4.6%"
+ },
+ {
+  "date": "2002-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2002)",
+  "actual": "14.9%",
+  "previous": "19.6%"
+ },
+ {
+  "date": "2002-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2002)",
+  "actual": "6.0%",
+  "previous": "5.0%"
+ },
+ {
+  "date": "2002-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2002)",
+  "actual": "9.3%",
+  "previous": "14.9%"
+ },
+ {
+  "date": "2002-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2002)",
+  "actual": "6.3%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2002-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2002)",
+  "actual": "7.4%",
+  "previous": "9.3%"
+ },
+ {
+  "date": "2002-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2002)",
+  "actual": "7.6%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2002-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2002)",
+  "actual": "4.8%",
+  "previous": "7.4%"
+ },
+ {
+  "date": "2002-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2002)",
+  "actual": "7.7%",
+  "previous": "7.6%"
+ },
+ {
+  "date": "2002-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2002)",
+  "actual": "3.9%",
+  "previous": "4.8%"
+ },
+ {
+  "date": "2002-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2002)",
+  "actual": "8.1%",
+  "previous": "7.7%"
+ },
+ {
+  "date": "2002-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2002)",
+  "actual": "3.9%",
+  "previous": "3.9%"
+ },
+ {
+  "date": "2002-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2002)",
+  "actual": "10.0%",
+  "previous": "8.1%"
+ },
+ {
+  "date": "2002-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2002)",
+  "actual": "7.8%",
+  "previous": "3.9%"
+ },
+ {
+  "date": "2002-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2002)",
+  "actual": "10.8%",
+  "previous": "10.0%"
+ },
+ {
+  "date": "2002-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2002)",
+  "actual": "10.7%",
+  "previous": "7.8%"
+ },
+ {
+  "date": "2002-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2002)",
+  "actual": "11.4%",
+  "previous": "10.8%"
+ },
+ {
+  "date": "2002-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2002)",
+  "actual": "9.3%",
+  "previous": "10.7%"
+ },
+ {
+  "date": "2002-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2002)",
+  "actual": "13.2%",
+  "previous": "11.4%"
+ },
+ {
+  "date": "2002-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2002)",
+  "actual": "10.1%",
+  "previous": "9.3%"
+ },
+ {
+  "date": "2002-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2002)",
+  "actual": "14.0%",
+  "previous": "13.2%"
+ },
+ {
+  "date": "2002-12",
+  "country": "Ghana",
+  "event": "Inflation (2002 average)",
+  "actual": "9.4%",
+  "previous": "41.5%"
+ },
+ {
+  "date": "2002-12",
+  "country": "Kenya",
+  "event": "Inflation (2002 average)",
+  "actual": "2.0%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2002-12",
+  "country": "Nigeria",
+  "event": "Inflation (2002 average)",
+  "actual": "12.9%",
+  "previous": "18.9%"
+ },
+ {
+  "date": "2002-12",
+  "country": "South Africa",
+  "event": "Inflation (2002 average)",
+  "actual": "9.5%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2003-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2002)",
+  "actual": "12.0%",
+  "previous": "10.1%"
+ },
+ {
+  "date": "2003-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2002)",
+  "actual": "13.5%",
+  "previous": "14.0%"
+ },
+ {
+  "date": "2003-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2003)",
+  "actual": "10.60%",
+  "previous": ""
+ },
+ {
+  "date": "2003-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2003)",
+  "actual": "13.5%",
+  "previous": "12.0%"
+ },
+ {
+  "date": "2003-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2003)",
+  "actual": "12.5%",
+  "previous": "13.5%"
+ },
+ {
+  "date": "2003-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2003)",
+  "actual": "7.30%",
+  "previous": "10.60%"
+ },
+ {
+  "date": "2003-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2003)",
+  "actual": "25.5%",
+  "previous": "13.5%"
+ },
+ {
+  "date": "2003-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2003)",
+  "actual": "11.1%",
+  "previous": "12.5%"
+ },
+ {
+  "date": "2003-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2003)",
+  "actual": "5.90%",
+  "previous": "7.30%"
+ },
+ {
+  "date": "2003-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2003)",
+  "actual": "29.8%",
+  "previous": "25.5%"
+ },
+ {
+  "date": "2003-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2003)",
+  "actual": "10.6%",
+  "previous": "11.1%"
+ },
+ {
+  "date": "2003-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2003)",
+  "actual": "8.30%",
+  "previous": "5.90%"
+ },
+ {
+  "date": "2003-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2003)",
+  "actual": "29.3%",
+  "previous": "29.8%"
+ },
+ {
+  "date": "2003-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2003)",
+  "actual": "9.0%",
+  "previous": "10.6%"
+ },
+ {
+  "date": "2003-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2003)",
+  "actual": "8.70%",
+  "previous": "8.30%"
+ },
+ {
+  "date": "2003-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2003)",
+  "actual": "31.6%",
+  "previous": "29.3%"
+ },
+ {
+  "date": "2003-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2003)",
+  "actual": "8.5%",
+  "previous": "9.0%"
+ },
+ {
+  "date": "2003-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2003)",
+  "actual": "14.00%",
+  "previous": "8.70%"
+ },
+ {
+  "date": "2003-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2003)",
+  "actual": "32.9%",
+  "previous": "31.6%"
+ },
+ {
+  "date": "2003-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2003)",
+  "actual": "7.4%",
+  "previous": "8.5%"
+ },
+ {
+  "date": "2003-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2003)",
+  "actual": "12.90%",
+  "previous": "14.00%"
+ },
+ {
+  "date": "2003-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2003)",
+  "actual": "33.0%",
+  "previous": "32.9%"
+ },
+ {
+  "date": "2003-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2003)",
+  "actual": "5.2%",
+  "previous": "7.4%"
+ },
+ {
+  "date": "2003-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2003)",
+  "actual": "12.40%",
+  "previous": "12.90%"
+ },
+ {
+  "date": "2003-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2003)",
+  "actual": "33.6%",
+  "previous": "33.0%"
+ },
+ {
+  "date": "2003-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2003)",
+  "actual": "4.8%",
+  "previous": "5.2%"
+ },
+ {
+  "date": "2003-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2003)",
+  "actual": "18.40%",
+  "previous": "12.40%"
+ },
+ {
+  "date": "2003-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2003)",
+  "actual": "29.8%",
+  "previous": "33.6%"
+ },
+ {
+  "date": "2003-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2003)",
+  "actual": "3.2%",
+  "previous": "4.8%"
+ },
+ {
+  "date": "2003-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2003)",
+  "actual": "23.60%",
+  "previous": "18.40%"
+ },
+ {
+  "date": "2003-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2003)",
+  "actual": "33.2%",
+  "previous": "29.8%"
+ },
+ {
+  "date": "2003-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2003)",
+  "actual": "0.9%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2003-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2003)",
+  "actual": "21.30%",
+  "previous": "23.60%"
+ },
+ {
+  "date": "2003-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2003)",
+  "actual": "33.6%",
+  "previous": "33.2%"
+ },
+ {
+  "date": "2003-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2003)",
+  "actual": "-1.4%",
+  "previous": "0.9%"
+ },
+ {
+  "date": "2003-12",
+  "country": "Ghana",
+  "event": "Inflation (2003 average)",
+  "actual": "29.8%",
+  "previous": "9.4%"
+ },
+ {
+  "date": "2003-12",
+  "country": "Kenya",
+  "event": "Inflation (2003 average)",
+  "actual": "9.8%",
+  "previous": "2.0%"
+ },
+ {
+  "date": "2003-12",
+  "country": "Nigeria",
+  "event": "Inflation (2003 average)",
+  "actual": "14.0%",
+  "previous": "12.9%"
+ },
+ {
+  "date": "2003-12",
+  "country": "South Africa",
+  "event": "Inflation (2003 average)",
+  "actual": "5.7%",
+  "previous": "9.5%"
+ },
+ {
+  "date": "2004-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2003)",
+  "actual": "23.80%",
+  "previous": "21.30%"
+ },
+ {
+  "date": "2004-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2003)",
+  "actual": "31.3%",
+  "previous": "33.6%"
+ },
+ {
+  "date": "2004-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2003)",
+  "actual": "-1.6%",
+  "previous": "-1.4%"
+ },
+ {
+  "date": "2004-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2004)",
+  "actual": "22.40%",
+  "previous": "23.80%"
+ },
+ {
+  "date": "2004-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2004)",
+  "actual": "29.0%",
+  "previous": "31.3%"
+ },
+ {
+  "date": "2004-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2004)",
+  "actual": "-2.0%",
+  "previous": "-1.6%"
+ },
+ {
+  "date": "2004-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2004)",
+  "actual": "24.80%",
+  "previous": "22.40%"
+ },
+ {
+  "date": "2004-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2004)",
+  "actual": "18.6%",
+  "previous": "29.0%"
+ },
+ {
+  "date": "2004-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2004)",
+  "actual": "-1.6%",
+  "previous": "-2.0%"
+ },
+ {
+  "date": "2004-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2004)",
+  "actual": "22.50%",
+  "previous": "24.80%"
+ },
+ {
+  "date": "2004-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2004)",
+  "actual": "15.6%",
+  "previous": "18.6%"
+ },
+ {
+  "date": "2004-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2004)",
+  "actual": "-1.7%",
+  "previous": "-1.6%"
+ },
+ {
+  "date": "2004-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2004)",
+  "actual": "17.50%",
+  "previous": "22.50%"
+ },
+ {
+  "date": "2004-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2004)",
+  "actual": "17.3%",
+  "previous": "15.6%"
+ },
+ {
+  "date": "2004-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2004)",
+  "actual": "-1.8%",
+  "previous": "-1.7%"
+ },
+ {
+  "date": "2004-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2004)",
+  "actual": "19.80%",
+  "previous": "17.50%"
+ },
+ {
+  "date": "2004-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2004)",
+  "actual": "17.6%",
+  "previous": "17.3%"
+ },
+ {
+  "date": "2004-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2004)",
+  "actual": "-1.8%",
+  "previous": "-1.8%"
+ },
+ {
+  "date": "2004-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2004)",
+  "actual": "14.10%",
+  "previous": "19.80%"
+ },
+ {
+  "date": "2004-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2004)",
+  "actual": "18.0%",
+  "previous": "17.6%"
+ },
+ {
+  "date": "2004-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2004)",
+  "actual": "-1.5%",
+  "previous": "-1.8%"
+ },
+ {
+  "date": "2004-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2004)",
+  "actual": "10.70%",
+  "previous": "14.10%"
+ },
+ {
+  "date": "2004-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2004)",
+  "actual": "15.0%",
+  "previous": "18.0%"
+ },
+ {
+  "date": "2004-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2004)",
+  "actual": "-0.8%",
+  "previous": "-1.5%"
+ },
+ {
+  "date": "2004-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2004)",
+  "actual": "13.00%",
+  "previous": "10.70%"
+ },
+ {
+  "date": "2004-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2004)",
+  "actual": "17.5%",
+  "previous": "15.0%"
+ },
+ {
+  "date": "2004-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2004)",
+  "actual": "-1.3%",
+  "previous": "-0.8%"
+ },
+ {
+  "date": "2004-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2004)",
+  "actual": "9.10%",
+  "previous": "13.00%"
+ },
+ {
+  "date": "2004-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2004)",
+  "actual": "19.6%",
+  "previous": "17.5%"
+ },
+ {
+  "date": "2004-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2004)",
+  "actual": "-0.6%",
+  "previous": "-1.3%"
+ },
+ {
+  "date": "2004-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2004)",
+  "actual": "10.70%",
+  "previous": "9.10%"
+ },
+ {
+  "date": "2004-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2004)",
+  "actual": "16.9%",
+  "previous": "19.6%"
+ },
+ {
+  "date": "2004-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2004)",
+  "actual": "0.5%",
+  "previous": "-0.6%"
+ },
+ {
+  "date": "2004-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2004)",
+  "actual": "10.00%",
+  "previous": "10.70%"
+ },
+ {
+  "date": "2004-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2004)",
+  "actual": "16.5%",
+  "previous": "16.9%"
+ },
+ {
+  "date": "2004-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2004)",
+  "actual": "2.3%",
+  "previous": "0.5%"
+ },
+ {
+  "date": "2004-12",
+  "country": "Ghana",
+  "event": "Inflation (2004 average)",
+  "actual": "18.0%",
+  "previous": "29.8%"
+ },
+ {
+  "date": "2004-12",
+  "country": "Kenya",
+  "event": "Inflation (2004 average)",
+  "actual": "11.6%",
+  "previous": "9.8%"
+ },
+ {
+  "date": "2004-12",
+  "country": "Nigeria",
+  "event": "Inflation (2004 average)",
+  "actual": "15.0%",
+  "previous": "14.0%"
+ },
+ {
+  "date": "2004-12",
+  "country": "South Africa",
+  "event": "Inflation (2004 average)",
+  "actual": "-0.7%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2005-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2004)",
+  "actual": "10.00%",
+  "previous": "10.00%"
+ },
+ {
+  "date": "2005-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2004)",
+  "actual": "16.4%",
+  "previous": "16.5%"
+ },
+ {
+  "date": "2005-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2004)",
+  "actual": "2.2%",
+  "previous": "2.3%"
+ },
+ {
+  "date": "2005-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2005)",
+  "actual": "9.80%",
+  "previous": "10.00%"
+ },
+ {
+  "date": "2005-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2005)",
+  "actual": "16.8%",
+  "previous": "16.4%"
+ },
+ {
+  "date": "2005-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2005)",
+  "actual": "2.1%",
+  "previous": "2.2%"
+ },
+ {
+  "date": "2005-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2005)",
+  "actual": "10.90%",
+  "previous": "9.80%"
+ },
+ {
+  "date": "2005-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2005)",
+  "actual": "17.0%",
+  "previous": "16.8%"
+ },
+ {
+  "date": "2005-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2005)",
+  "actual": "1.8%",
+  "previous": "2.1%"
+ },
+ {
+  "date": "2005-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2005)",
+  "actual": "16.30%",
+  "previous": "10.90%"
+ },
+ {
+  "date": "2005-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2005)",
+  "actual": "17.8%",
+  "previous": "17.0%"
+ },
+ {
+  "date": "2005-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2005)",
+  "actual": "1.9%",
+  "previous": "1.8%"
+ },
+ {
+  "date": "2005-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2005)",
+  "actual": "17.90%",
+  "previous": "16.30%"
+ },
+ {
+  "date": "2005-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2005)",
+  "actual": "17.1%",
+  "previous": "17.8%"
+ },
+ {
+  "date": "2005-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2005)",
+  "actual": "2.1%",
+  "previous": "1.9%"
+ },
+ {
+  "date": "2005-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2005)",
+  "actual": "16.80%",
+  "previous": "17.90%"
+ },
+ {
+  "date": "2005-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2005)",
+  "actual": "14.5%",
+  "previous": "17.1%"
+ },
+ {
+  "date": "2005-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2005)",
+  "actual": "1.9%",
+  "previous": "2.1%"
+ },
+ {
+  "date": "2005-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2005)",
+  "actual": "18.60%",
+  "previous": "16.80%"
+ },
+ {
+  "date": "2005-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2005)",
+  "actual": "14.0%",
+  "previous": "14.5%"
+ },
+ {
+  "date": "2005-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2005)",
+  "actual": "1.6%",
+  "previous": "1.9%"
+ },
+ {
+  "date": "2005-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2005)",
+  "actual": "26.10%",
+  "previous": "18.60%"
+ },
+ {
+  "date": "2005-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2005)",
+  "actual": "17.3%",
+  "previous": "14.0%"
+ },
+ {
+  "date": "2005-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2005)",
+  "actual": "2.1%",
+  "previous": "1.6%"
+ },
+ {
+  "date": "2005-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2005)",
+  "actual": "28.20%",
+  "previous": "26.10%"
+ },
+ {
+  "date": "2005-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2005)",
+  "actual": "13.3%",
+  "previous": "17.3%"
+ },
+ {
+  "date": "2005-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2005)",
+  "actual": "2.5%",
+  "previous": "2.1%"
+ },
+ {
+  "date": "2005-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2005)",
+  "actual": "24.30%",
+  "previous": "28.20%"
+ },
+ {
+  "date": "2005-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2005)",
+  "actual": "14.3%",
+  "previous": "13.3%"
+ },
+ {
+  "date": "2005-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2005)",
+  "actual": "2.6%",
+  "previous": "2.5%"
+ },
+ {
+  "date": "2005-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2005)",
+  "actual": "18.60%",
+  "previous": "24.30%"
+ },
+ {
+  "date": "2005-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2005)",
+  "actual": "14.9%",
+  "previous": "14.3%"
+ },
+ {
+  "date": "2005-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2005)",
+  "actual": "2.4%",
+  "previous": "2.6%"
+ },
+ {
+  "date": "2005-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2005)",
+  "actual": "15.10%",
+  "previous": "18.60%"
+ },
+ {
+  "date": "2005-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2005)",
+  "actual": "14.7%",
+  "previous": "14.9%"
+ },
+ {
+  "date": "2005-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2005)",
+  "actual": "1.8%",
+  "previous": "2.4%"
+ },
+ {
+  "date": "2005-12",
+  "country": "Ghana",
+  "event": "Inflation (2005 average)",
+  "actual": "15.4%",
+  "previous": "18.0%"
+ },
+ {
+  "date": "2005-12",
+  "country": "Kenya",
+  "event": "Inflation (2005 average)",
+  "actual": "10.3%",
+  "previous": "11.6%"
+ },
+ {
+  "date": "2005-12",
+  "country": "Nigeria",
+  "event": "Inflation (2005 average)",
+  "actual": "17.9%",
+  "previous": "15.0%"
+ },
+ {
+  "date": "2005-12",
+  "country": "South Africa",
+  "event": "Inflation (2005 average)",
+  "actual": "2.1%",
+  "previous": "-0.7%"
+ },
+ {
+  "date": "2006-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2005)",
+  "actual": "11.60%",
+  "previous": "15.10%"
+ },
+ {
+  "date": "2006-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2005)",
+  "actual": "13.9%",
+  "previous": "14.7%"
+ },
+ {
+  "date": "2006-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2005)",
+  "actual": "2.0%",
+  "previous": "1.8%"
+ },
+ {
+  "date": "2006-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2006)",
+  "actual": "10.70%",
+  "previous": "11.60%"
+ },
+ {
+  "date": "2006-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2006)",
+  "actual": "12.8%",
+  "previous": "13.9%"
+ },
+ {
+  "date": "2006-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2006)",
+  "actual": "2.1%",
+  "previous": "2.0%"
+ },
+ {
+  "date": "2006-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2006)",
+  "actual": "10.80%",
+  "previous": "10.70%"
+ },
+ {
+  "date": "2006-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2006)",
+  "actual": "12.3%",
+  "previous": "12.8%"
+ },
+ {
+  "date": "2006-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2006)",
+  "actual": "2.2%",
+  "previous": "2.1%"
+ },
+ {
+  "date": "2006-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2006)",
+  "actual": "12.00%",
+  "previous": "10.80%"
+ },
+ {
+  "date": "2006-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2006)",
+  "actual": "11.3%",
+  "previous": "12.3%"
+ },
+ {
+  "date": "2006-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2006)",
+  "actual": "1.9%",
+  "previous": "2.2%"
+ },
+ {
+  "date": "2006-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2006)",
+  "actual": "12.60%",
+  "previous": "12.00%"
+ },
+ {
+  "date": "2006-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2006)",
+  "actual": "11.2%",
+  "previous": "11.3%"
+ },
+ {
+  "date": "2006-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2006)",
+  "actual": "1.8%",
+  "previous": "1.9%"
+ },
+ {
+  "date": "2006-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2006)",
+  "actual": "10.50%",
+  "previous": "12.60%"
+ },
+ {
+  "date": "2006-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2006)",
+  "actual": "11.7%",
+  "previous": "11.2%"
+ },
+ {
+  "date": "2006-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2006)",
+  "actual": "2.4%",
+  "previous": "1.8%"
+ },
+ {
+  "date": "2006-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2006)",
+  "actual": "8.50%",
+  "previous": "10.50%"
+ },
+ {
+  "date": "2006-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2006)",
+  "actual": "11.4%",
+  "previous": "11.7%"
+ },
+ {
+  "date": "2006-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2006)",
+  "actual": "3.4%",
+  "previous": "2.4%"
+ },
+ {
+  "date": "2006-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2006)",
+  "actual": "3.00%",
+  "previous": "8.50%"
+ },
+ {
+  "date": "2006-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2006)",
+  "actual": "12.9%",
+  "previous": "11.4%"
+ },
+ {
+  "date": "2006-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2006)",
+  "actual": "3.3%",
+  "previous": "3.4%"
+ },
+ {
+  "date": "2006-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2006)",
+  "actual": "3.70%",
+  "previous": "3.00%"
+ },
+ {
+  "date": "2006-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2006)",
+  "actual": "12.6%",
+  "previous": "12.9%"
+ },
+ {
+  "date": "2006-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2006)",
+  "actual": "3.9%",
+  "previous": "3.3%"
+ },
+ {
+  "date": "2006-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2006)",
+  "actual": "6.30%",
+  "previous": "3.70%"
+ },
+ {
+  "date": "2006-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2006)",
+  "actual": "11.7%",
+  "previous": "12.6%"
+ },
+ {
+  "date": "2006-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2006)",
+  "actual": "4.1%",
+  "previous": "3.9%"
+ },
+ {
+  "date": "2006-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2006)",
+  "actual": "6.10%",
+  "previous": "6.30%"
+ },
+ {
+  "date": "2006-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2006)",
+  "actual": "10.9%",
+  "previous": "11.7%"
+ },
+ {
+  "date": "2006-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2006)",
+  "actual": "4.5%",
+  "previous": "4.1%"
+ },
+ {
+  "date": "2006-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2006)",
+  "actual": "7.80%",
+  "previous": "6.10%"
+ },
+ {
+  "date": "2006-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2006)",
+  "actual": "10.7%",
+  "previous": "10.9%"
+ },
+ {
+  "date": "2006-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2006)",
+  "actual": "4.5%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2006-12",
+  "country": "Ghana",
+  "event": "Inflation (2006 average)",
+  "actual": "11.7%",
+  "previous": "15.4%"
+ },
+ {
+  "date": "2006-12",
+  "country": "Kenya",
+  "event": "Inflation (2006 average)",
+  "actual": "14.5%",
+  "previous": "10.3%"
+ },
+ {
+  "date": "2006-12",
+  "country": "Nigeria",
+  "event": "Inflation (2006 average)",
+  "actual": "8.2%",
+  "previous": "17.9%"
+ },
+ {
+  "date": "2006-12",
+  "country": "South Africa",
+  "event": "Inflation (2006 average)",
+  "actual": "3.2%",
+  "previous": "2.1%"
+ },
+ {
+  "date": "2007-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2006)",
+  "actual": "8.50%",
+  "previous": "7.80%"
+ },
+ {
+  "date": "2007-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2006)",
+  "actual": "10.9%",
+  "previous": "10.7%"
+ },
+ {
+  "date": "2007-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2006)",
+  "actual": "4.8%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2007-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2007)",
+  "actual": "8.00%",
+  "previous": "8.50%"
+ },
+ {
+  "date": "2007-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2007)",
+  "actual": "10.9%",
+  "previous": "10.9%"
+ },
+ {
+  "date": "2007-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2007)",
+  "actual": "5.2%",
+  "previous": "4.8%"
+ },
+ {
+  "date": "2007-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2007)",
+  "actual": "7.10%",
+  "previous": "8.00%"
+ },
+ {
+  "date": "2007-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2007)",
+  "actual": "10.4%",
+  "previous": "10.9%"
+ },
+ {
+  "date": "2007-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2007)",
+  "actual": "4.9%",
+  "previous": "5.2%"
+ },
+ {
+  "date": "2007-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2007)",
+  "actual": "5.20%",
+  "previous": "7.10%"
+ },
+ {
+  "date": "2007-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2007)",
+  "actual": "10.2%",
+  "previous": "10.4%"
+ },
+ {
+  "date": "2007-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2007)",
+  "actual": "5.3%",
+  "previous": "4.9%"
+ },
+ {
+  "date": "2007-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2007)",
+  "actual": "4.20%",
+  "previous": "5.20%"
+ },
+ {
+  "date": "2007-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2007)",
+  "actual": "10.5%",
+  "previous": "10.2%"
+ },
+ {
+  "date": "2007-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2007)",
+  "actual": "6.0%",
+  "previous": "5.3%"
+ },
+ {
+  "date": "2007-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2007)",
+  "actual": "4.60%",
+  "previous": "4.20%"
+ },
+ {
+  "date": "2007-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2007)",
+  "actual": "11.0%",
+  "previous": "10.5%"
+ },
+ {
+  "date": "2007-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2007)",
+  "actual": "6.0%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2007-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2007)",
+  "actual": "6.40%",
+  "previous": "4.60%"
+ },
+ {
+  "date": "2007-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2007)",
+  "actual": "10.7%",
+  "previous": "11.0%"
+ },
+ {
+  "date": "2007-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2007)",
+  "actual": "6.0%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2007-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2007)",
+  "actual": "4.80%",
+  "previous": "6.40%"
+ },
+ {
+  "date": "2007-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2007)",
+  "actual": "10.1%",
+  "previous": "10.7%"
+ },
+ {
+  "date": "2007-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2007)",
+  "actual": "6.2%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2007-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2007)",
+  "actual": "4.20%",
+  "previous": "4.80%"
+ },
+ {
+  "date": "2007-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2007)",
+  "actual": "10.4%",
+  "previous": "10.1%"
+ },
+ {
+  "date": "2007-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2007)",
+  "actual": "6.2%",
+  "previous": "6.2%"
+ },
+ {
+  "date": "2007-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2007)",
+  "actual": "4.10%",
+  "previous": "4.20%"
+ },
+ {
+  "date": "2007-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2007)",
+  "actual": "10.2%",
+  "previous": "10.4%"
+ },
+ {
+  "date": "2007-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2007)",
+  "actual": "6.5%",
+  "previous": "6.2%"
+ },
+ {
+  "date": "2007-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2007)",
+  "actual": "4.60%",
+  "previous": "4.10%"
+ },
+ {
+  "date": "2007-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2007)",
+  "actual": "10.1%",
+  "previous": "10.2%"
+ },
+ {
+  "date": "2007-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2007)",
+  "actual": "6.9%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2007-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2007)",
+  "actual": "5.20%",
+  "previous": "4.60%"
+ },
+ {
+  "date": "2007-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2007)",
+  "actual": "11.4%",
+  "previous": "10.1%"
+ },
+ {
+  "date": "2007-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2007)",
+  "actual": "7.2%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2007-12",
+  "country": "Ghana",
+  "event": "Inflation (2007 average)",
+  "actual": "10.7%",
+  "previous": "11.7%"
+ },
+ {
+  "date": "2007-12",
+  "country": "Kenya",
+  "event": "Inflation (2007 average)",
+  "actual": "9.8%",
+  "previous": "14.5%"
+ },
+ {
+  "date": "2007-12",
+  "country": "Nigeria",
+  "event": "Inflation (2007 average)",
+  "actual": "5.4%",
+  "previous": "8.2%"
+ },
+ {
+  "date": "2007-12",
+  "country": "South Africa",
+  "event": "Inflation (2007 average)",
+  "actual": "6.2%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2008-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2007)",
+  "actual": "6.60%",
+  "previous": "5.20%"
+ },
+ {
+  "date": "2008-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2007)",
+  "actual": "12.7%",
+  "previous": "11.4%"
+ },
+ {
+  "date": "2008-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2007)",
+  "actual": "7.6%",
+  "previous": "7.2%"
+ },
+ {
+  "date": "2008-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2008)",
+  "actual": "8.60%",
+  "previous": "6.60%"
+ },
+ {
+  "date": "2008-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2008)",
+  "actual": "12.8%",
+  "previous": "12.7%"
+ },
+ {
+  "date": "2008-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2008)",
+  "actual": "8.3%",
+  "previous": "7.6%"
+ },
+ {
+  "date": "2008-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2008)",
+  "actual": "8.00%",
+  "previous": "8.60%"
+ },
+ {
+  "date": "2008-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2008)",
+  "actual": "13.2%",
+  "previous": "12.8%"
+ },
+ {
+  "date": "2008-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2008)",
+  "actual": "8.7%",
+  "previous": "8.3%"
+ },
+ {
+  "date": "2008-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2008)",
+  "actual": "7.80%",
+  "previous": "8.00%"
+ },
+ {
+  "date": "2008-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2008)",
+  "actual": "13.8%",
+  "previous": "13.2%"
+ },
+ {
+  "date": "2008-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2008)",
+  "actual": "9.5%",
+  "previous": "8.7%"
+ },
+ {
+  "date": "2008-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2008)",
+  "actual": "8.20%",
+  "previous": "7.80%"
+ },
+ {
+  "date": "2008-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2008)",
+  "actual": "15.3%",
+  "previous": "13.8%"
+ },
+ {
+  "date": "2008-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2008)",
+  "actual": "9.3%",
+  "previous": "9.5%"
+ },
+ {
+  "date": "2008-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2008)",
+  "actual": "9.70%",
+  "previous": "8.20%"
+ },
+ {
+  "date": "2008-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2008)",
+  "actual": "16.9%",
+  "previous": "15.3%"
+ },
+ {
+  "date": "2008-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2008)",
+  "actual": "9.6%",
+  "previous": "9.3%"
+ },
+ {
+  "date": "2008-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2008)",
+  "actual": "12.00%",
+  "previous": "9.70%"
+ },
+ {
+  "date": "2008-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2008)",
+  "actual": "18.4%",
+  "previous": "16.9%"
+ },
+ {
+  "date": "2008-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2008)",
+  "actual": "10.3%",
+  "previous": "9.6%"
+ },
+ {
+  "date": "2008-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2008)",
+  "actual": "14.00%",
+  "previous": "12.00%"
+ },
+ {
+  "date": "2008-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2008)",
+  "actual": "18.3%",
+  "previous": "18.4%"
+ },
+ {
+  "date": "2008-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2008)",
+  "actual": "11.1%",
+  "previous": "10.3%"
+ },
+ {
+  "date": "2008-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2008)",
+  "actual": "12.40%",
+  "previous": "14.00%"
+ },
+ {
+  "date": "2008-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2008)",
+  "actual": "18.1%",
+  "previous": "18.3%"
+ },
+ {
+  "date": "2008-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2008)",
+  "actual": "11.2%",
+  "previous": "11.1%"
+ },
+ {
+  "date": "2008-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2008)",
+  "actual": "13.00%",
+  "previous": "12.40%"
+ },
+ {
+  "date": "2008-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2008)",
+  "actual": "17.9%",
+  "previous": "18.1%"
+ },
+ {
+  "date": "2008-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2008)",
+  "actual": "11.0%",
+  "previous": "11.2%"
+ },
+ {
+  "date": "2008-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2008)",
+  "actual": "14.70%",
+  "previous": "13.00%"
+ },
+ {
+  "date": "2008-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2008)",
+  "actual": "17.3%",
+  "previous": "17.9%"
+ },
+ {
+  "date": "2008-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2008)",
+  "actual": "10.5%",
+  "previous": "11.0%"
+ },
+ {
+  "date": "2008-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2008)",
+  "actual": "14.80%",
+  "previous": "14.70%"
+ },
+ {
+  "date": "2008-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2008)",
+  "actual": "17.4%",
+  "previous": "17.3%"
+ },
+ {
+  "date": "2008-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2008)",
+  "actual": "10.2%",
+  "previous": "10.5%"
+ },
+ {
+  "date": "2008-12",
+  "country": "Ghana",
+  "event": "Inflation (2008 average)",
+  "actual": "16.5%",
+  "previous": "10.7%"
+ },
+ {
+  "date": "2008-12",
+  "country": "Kenya",
+  "event": "Inflation (2008 average)",
+  "actual": "26.2%",
+  "previous": "9.8%"
+ },
+ {
+  "date": "2008-12",
+  "country": "Nigeria",
+  "event": "Inflation (2008 average)",
+  "actual": "11.6%",
+  "previous": "5.4%"
+ },
+ {
+  "date": "2008-12",
+  "country": "South Africa",
+  "event": "Inflation (2008 average)",
+  "actual": "9.9%",
+  "previous": "6.2%"
+ },
+ {
+  "date": "2009-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2008)",
+  "actual": "15.10%",
+  "previous": "14.80%"
+ },
+ {
+  "date": "2009-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2008)",
+  "actual": "18.1%",
+  "previous": "17.4%"
+ },
+ {
+  "date": "2009-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2008)",
+  "actual": "9.2%",
+  "previous": "10.2%"
+ },
+ {
+  "date": "2009-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2009)",
+  "actual": "14.00%",
+  "previous": "15.10%"
+ },
+ {
+  "date": "2009-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2009)",
+  "actual": "19.9%",
+  "previous": "18.1%"
+ },
+ {
+  "date": "2009-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2009)",
+  "actual": "8.4%",
+  "previous": "9.2%"
+ },
+ {
+  "date": "2009-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2009)",
+  "actual": "14.60%",
+  "previous": "14.00%"
+ },
+ {
+  "date": "2009-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2009)",
+  "actual": "20.3%",
+  "previous": "19.9%"
+ },
+ {
+  "date": "2009-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2009)",
+  "actual": "9.1%",
+  "previous": "8.4%"
+ },
+ {
+  "date": "2009-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2009)",
+  "actual": "14.40%",
+  "previous": "14.60%"
+ },
+ {
+  "date": "2009-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2009)",
+  "actual": "20.5%",
+  "previous": "20.3%"
+ },
+ {
+  "date": "2009-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2009)",
+  "actual": "9.2%",
+  "previous": "9.1%"
+ },
+ {
+  "date": "2009-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2009)",
+  "actual": "13.30%",
+  "previous": "14.40%"
+ },
+ {
+  "date": "2009-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2009)",
+  "actual": "20.6%",
+  "previous": "20.5%"
+ },
+ {
+  "date": "2009-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2009)",
+  "actual": "8.9%",
+  "previous": "9.2%"
+ },
+ {
+  "date": "2009-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2009)",
+  "actual": "13.20%",
+  "previous": "13.30%"
+ },
+ {
+  "date": "2009-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2009)",
+  "actual": "20.1%",
+  "previous": "20.6%"
+ },
+ {
+  "date": "2009-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2009)",
+  "actual": "8.4%",
+  "previous": "8.9%"
+ },
+ {
+  "date": "2009-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2009)",
+  "actual": "11.20%",
+  "previous": "13.20%"
+ },
+ {
+  "date": "2009-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2009)",
+  "actual": "20.7%",
+  "previous": "20.1%"
+ },
+ {
+  "date": "2009-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2009)",
+  "actual": "7.3%",
+  "previous": "8.4%"
+ },
+ {
+  "date": "2009-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2009)",
+  "actual": "11.10%",
+  "previous": "11.20%"
+ },
+ {
+  "date": "2009-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2009)",
+  "actual": "20.5%",
+  "previous": "20.7%"
+ },
+ {
+  "date": "2009-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2009)",
+  "actual": "6.5%",
+  "previous": "7.3%"
+ },
+ {
+  "date": "2009-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2009)",
+  "actual": "11.00%",
+  "previous": "11.10%"
+ },
+ {
+  "date": "2009-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2009)",
+  "actual": "19.6%",
+  "previous": "20.5%"
+ },
+ {
+  "date": "2009-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2009)",
+  "actual": "6.3%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2009-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2009)",
+  "actual": "10.40%",
+  "previous": "11.00%"
+ },
+ {
+  "date": "2009-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2009)",
+  "actual": "18.4%",
+  "previous": "19.6%"
+ },
+ {
+  "date": "2009-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2009)",
+  "actual": "6.0%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2009-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2009)",
+  "actual": "11.60%",
+  "previous": "10.40%"
+ },
+ {
+  "date": "2009-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2009)",
+  "actual": "18.0%",
+  "previous": "18.4%"
+ },
+ {
+  "date": "2009-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2009)",
+  "actual": "5.5%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2009-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2009)",
+  "actual": "12.40%",
+  "previous": "11.60%"
+ },
+ {
+  "date": "2009-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2009)",
+  "actual": "16.9%",
+  "previous": "18.0%"
+ },
+ {
+  "date": "2009-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2009)",
+  "actual": "5.5%",
+  "previous": "5.5%"
+ },
+ {
+  "date": "2009-12",
+  "country": "Ghana",
+  "event": "Inflation (2009 average)",
+  "actual": "19.2%",
+  "previous": "16.5%"
+ },
+ {
+  "date": "2009-12",
+  "country": "Kenya",
+  "event": "Inflation (2009 average)",
+  "actual": "9.2%",
+  "previous": "26.2%"
+ },
+ {
+  "date": "2009-12",
+  "country": "Nigeria",
+  "event": "Inflation (2009 average)",
+  "actual": "12.5%",
+  "previous": "11.6%"
+ },
+ {
+  "date": "2009-12",
+  "country": "South Africa",
+  "event": "Inflation (2009 average)",
+  "actual": "7.2%",
+  "previous": "9.9%"
+ },
+ {
+  "date": "2010-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2009)",
+  "actual": "13.90%",
+  "previous": "12.40%"
+ },
+ {
+  "date": "2010-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2009)",
+  "actual": "16.0%",
+  "previous": "16.9%"
+ },
+ {
+  "date": "2010-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2009)",
+  "actual": "6.2%",
+  "previous": "5.5%"
+ },
+ {
+  "date": "2010-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2010)",
+  "actual": "14.40%",
+  "previous": "13.90%"
+ },
+ {
+  "date": "2010-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2010)",
+  "actual": "14.8%",
+  "previous": "16.0%"
+ },
+ {
+  "date": "2010-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2010)",
+  "actual": "5.7%",
+  "previous": "6.2%"
+ },
+ {
+  "date": "2010-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2010)",
+  "actual": "15.60%",
+  "previous": "14.40%"
+ },
+ {
+  "date": "2010-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2010)",
+  "actual": "14.2%",
+  "previous": "14.8%"
+ },
+ {
+  "date": "2010-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2010)",
+  "actual": "5.2%",
+  "previous": ""
+ },
+ {
+  "date": "2010-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2010)",
+  "actual": "5.5%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2010-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2010)",
+  "actual": "14.80%",
+  "previous": "15.60%"
+ },
+ {
+  "date": "2010-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2010)",
+  "actual": "13.3%",
+  "previous": "14.2%"
+ },
+ {
+  "date": "2010-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2010)",
+  "actual": "4.0%",
+  "previous": "5.2%"
+ },
+ {
+  "date": "2010-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2010)",
+  "actual": "4.7%",
+  "previous": "5.5%"
+ },
+ {
+  "date": "2010-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2010)",
+  "actual": "15.00%",
+  "previous": "14.80%"
+ },
+ {
+  "date": "2010-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2010)",
+  "actual": "11.7%",
+  "previous": "13.3%"
+ },
+ {
+  "date": "2010-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2010)",
+  "actual": "3.7%",
+  "previous": "4.0%"
+ },
+ {
+  "date": "2010-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2010)",
+  "actual": "4.3%",
+  "previous": "4.7%"
+ },
+ {
+  "date": "2010-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2010)",
+  "actual": "12.90%",
+  "previous": "15.00%"
+ },
+ {
+  "date": "2010-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2010)",
+  "actual": "10.7%",
+  "previous": "11.7%"
+ },
+ {
+  "date": "2010-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2010)",
+  "actual": "3.9%",
+  "previous": "3.7%"
+ },
+ {
+  "date": "2010-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2010)",
+  "actual": "4.3%",
+  "previous": "4.3%"
+ },
+ {
+  "date": "2010-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2010)",
+  "actual": "14.10%",
+  "previous": "12.90%"
+ },
+ {
+  "date": "2010-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2010)",
+  "actual": "9.5%",
+  "previous": "10.7%"
+ },
+ {
+  "date": "2010-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2010)",
+  "actual": "3.5%",
+  "previous": "3.9%"
+ },
+ {
+  "date": "2010-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2010)",
+  "actual": "3.8%",
+  "previous": "4.3%"
+ },
+ {
+  "date": "2010-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2010)",
+  "actual": "13.00%",
+  "previous": "14.10%"
+ },
+ {
+  "date": "2010-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2010)",
+  "actual": "9.5%",
+  "previous": "9.5%"
+ },
+ {
+  "date": "2010-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2010)",
+  "actual": "3.6%",
+  "previous": "3.5%"
+ },
+ {
+  "date": "2010-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2010)",
+  "actual": "3.8%",
+  "previous": "3.8%"
+ },
+ {
+  "date": "2010-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2010)",
+  "actual": "13.70%",
+  "previous": "13.00%"
+ },
+ {
+  "date": "2010-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2010)",
+  "actual": "9.4%",
+  "previous": "9.5%"
+ },
+ {
+  "date": "2010-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2010)",
+  "actual": "3.2%",
+  "previous": "3.6%"
+ },
+ {
+  "date": "2010-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2010)",
+  "actual": "3.4%",
+  "previous": "3.8%"
+ },
+ {
+  "date": "2010-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2010)",
+  "actual": "13.60%",
+  "previous": "13.70%"
+ },
+ {
+  "date": "2010-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2010)",
+  "actual": "9.4%",
+  "previous": "9.4%"
+ },
+ {
+  "date": "2010-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2010)",
+  "actual": "3.2%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2010-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2010)",
+  "actual": "3.2%",
+  "previous": "3.4%"
+ },
+ {
+  "date": "2010-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2010)",
+  "actual": "13.40%",
+  "previous": "13.60%"
+ },
+ {
+  "date": "2010-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2010)",
+  "actual": "9.4%",
+  "previous": "9.4%"
+ },
+ {
+  "date": "2010-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2010)",
+  "actual": "3.2%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2010-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2010)",
+  "actual": "3.4%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2010-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2010)",
+  "actual": "12.80%",
+  "previous": "13.40%"
+ },
+ {
+  "date": "2010-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2010)",
+  "actual": "9.1%",
+  "previous": "9.4%"
+ },
+ {
+  "date": "2010-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2010)",
+  "actual": "3.8%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2010-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2010)",
+  "actual": "3.6%",
+  "previous": "3.4%"
+ },
+ {
+  "date": "2010-12",
+  "country": "Ghana",
+  "event": "Inflation (2010 average)",
+  "actual": "10.7%",
+  "previous": "19.2%"
+ },
+ {
+  "date": "2010-12",
+  "country": "Kenya",
+  "event": "Inflation (2010 average)",
+  "actual": "4.0%",
+  "previous": "9.2%"
+ },
+ {
+  "date": "2010-12",
+  "country": "Nigeria",
+  "event": "Inflation (2010 average)",
+  "actual": "13.7%",
+  "previous": "12.5%"
+ },
+ {
+  "date": "2010-12",
+  "country": "South Africa",
+  "event": "Inflation (2010 average)",
+  "actual": "4.1%",
+  "previous": "7.2%"
+ },
+ {
+  "date": "2011-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2010)",
+  "actual": "11.80%",
+  "previous": "12.80%"
+ },
+ {
+  "date": "2011-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2010)",
+  "actual": "8.6%",
+  "previous": "9.1%"
+ },
+ {
+  "date": "2011-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2010)",
+  "actual": "4.5%",
+  "previous": "3.8%"
+ },
+ {
+  "date": "2011-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2010)",
+  "actual": "3.3%",
+  "previous": "3.6%"
+ },
+ {
+  "date": "2011-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2011)",
+  "actual": "12.10%",
+  "previous": "11.80%"
+ },
+ {
+  "date": "2011-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2011)",
+  "actual": "9.1%",
+  "previous": "8.6%"
+ },
+ {
+  "date": "2011-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2011)",
+  "actual": "5.4%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2011-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2011)",
+  "actual": "3.8%",
+  "previous": "3.3%"
+ },
+ {
+  "date": "2011-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2011)",
+  "actual": "11.10%",
+  "previous": "12.10%"
+ },
+ {
+  "date": "2011-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2011)",
+  "actual": "9.2%",
+  "previous": "9.1%"
+ },
+ {
+  "date": "2011-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2011)",
+  "actual": "6.5%",
+  "previous": "5.4%"
+ },
+ {
+  "date": "2011-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2011)",
+  "actual": "3.5%",
+  "previous": "3.8%"
+ },
+ {
+  "date": "2011-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2011)",
+  "actual": "12.80%",
+  "previous": "11.10%"
+ },
+ {
+  "date": "2011-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2011)",
+  "actual": "9.1%",
+  "previous": "9.2%"
+ },
+ {
+  "date": "2011-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2011)",
+  "actual": "9.2%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2011-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2011)",
+  "actual": "3.9%",
+  "previous": "3.5%"
+ },
+ {
+  "date": "2011-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2011)",
+  "actual": "11.30%",
+  "previous": "12.80%"
+ },
+ {
+  "date": "2011-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2011)",
+  "actual": "9.0%",
+  "previous": "9.1%"
+ },
+ {
+  "date": "2011-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2011)",
+  "actual": "12.1%",
+  "previous": "9.2%"
+ },
+ {
+  "date": "2011-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2011)",
+  "actual": "4.3%",
+  "previous": "3.9%"
+ },
+ {
+  "date": "2011-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2011)",
+  "actual": "12.40%",
+  "previous": "11.30%"
+ },
+ {
+  "date": "2011-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2011)",
+  "actual": "8.9%",
+  "previous": "9.0%"
+ },
+ {
+  "date": "2011-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2011)",
+  "actual": "12.9%",
+  "previous": "12.1%"
+ },
+ {
+  "date": "2011-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2011)",
+  "actual": "4.5%",
+  "previous": "4.3%"
+ },
+ {
+  "date": "2011-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2011)",
+  "actual": "10.20%",
+  "previous": "12.40%"
+ },
+ {
+  "date": "2011-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2011)",
+  "actual": "8.6%",
+  "previous": "8.9%"
+ },
+ {
+  "date": "2011-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2011)",
+  "actual": "14.5%",
+  "previous": "12.9%"
+ },
+ {
+  "date": "2011-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2011)",
+  "actual": "5.1%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2011-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2011)",
+  "actual": "9.40%",
+  "previous": "10.20%"
+ },
+ {
+  "date": "2011-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2011)",
+  "actual": "8.4%",
+  "previous": "8.6%"
+ },
+ {
+  "date": "2011-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2011)",
+  "actual": "15.5%",
+  "previous": "14.5%"
+ },
+ {
+  "date": "2011-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2011)",
+  "actual": "5.1%",
+  "previous": "5.1%"
+ },
+ {
+  "date": "2011-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2011)",
+  "actual": "9.30%",
+  "previous": "9.40%"
+ },
+ {
+  "date": "2011-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2011)",
+  "actual": "8.4%",
+  "previous": "8.4%"
+ },
+ {
+  "date": "2011-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2011)",
+  "actual": "16.7%",
+  "previous": "15.5%"
+ },
+ {
+  "date": "2011-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2011)",
+  "actual": "5.1%",
+  "previous": "5.1%"
+ },
+ {
+  "date": "2011-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2011)",
+  "actual": "10.30%",
+  "previous": "9.30%"
+ },
+ {
+  "date": "2011-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2011)",
+  "actual": "8.4%",
+  "previous": "8.4%"
+ },
+ {
+  "date": "2011-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2011)",
+  "actual": "17.3%",
+  "previous": "16.7%"
+ },
+ {
+  "date": "2011-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2011)",
+  "actual": "5.9%",
+  "previous": "5.1%"
+ },
+ {
+  "date": "2011-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2011)",
+  "actual": "10.50%",
+  "previous": "10.30%"
+ },
+ {
+  "date": "2011-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2011)",
+  "actual": "8.6%",
+  "previous": "8.4%"
+ },
+ {
+  "date": "2011-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2011)",
+  "actual": "18.9%",
+  "previous": "17.3%"
+ },
+ {
+  "date": "2011-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2011)",
+  "actual": "6.3%",
+  "previous": "5.9%"
+ },
+ {
+  "date": "2011-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2011)",
+  "actual": "10.50%",
+  "previous": "10.50%"
+ },
+ {
+  "date": "2011-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2011)",
+  "actual": "8.5%",
+  "previous": "8.6%"
+ },
+ {
+  "date": "2011-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2011)",
+  "actual": "19.7%",
+  "previous": "18.9%"
+ },
+ {
+  "date": "2011-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2011)",
+  "actual": "6.1%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2011-12",
+  "country": "Ghana",
+  "event": "Inflation (2011 average)",
+  "actual": "8.7%",
+  "previous": "10.7%"
+ },
+ {
+  "date": "2011-12",
+  "country": "Kenya",
+  "event": "Inflation (2011 average)",
+  "actual": "14.0%",
+  "previous": "4.0%"
+ },
+ {
+  "date": "2011-12",
+  "country": "Nigeria",
+  "event": "Inflation (2011 average)",
+  "actual": "10.8%",
+  "previous": "13.7%"
+ },
+ {
+  "date": "2011-12",
+  "country": "South Africa",
+  "event": "Inflation (2011 average)",
+  "actual": "5.0%",
+  "previous": "4.1%"
+ },
+ {
+  "date": "2012-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2011)",
+  "actual": "10.30%",
+  "previous": "10.50%"
+ },
+ {
+  "date": "2012-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2011)",
+  "actual": "8.6%",
+  "previous": "8.5%"
+ },
+ {
+  "date": "2012-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2011)",
+  "actual": "18.9%",
+  "previous": "19.7%"
+ },
+ {
+  "date": "2012-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2011)",
+  "actual": "6.3%",
+  "previous": "6.1%"
+ },
+ {
+  "date": "2012-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2012)",
+  "actual": "12.60%",
+  "previous": "10.30%"
+ },
+ {
+  "date": "2012-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2012)",
+  "actual": "8.7%",
+  "previous": "8.6%"
+ },
+ {
+  "date": "2012-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2012)",
+  "actual": "18.3%",
+  "previous": "18.9%"
+ },
+ {
+  "date": "2012-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2012)",
+  "actual": "6.0%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2012-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2012)",
+  "actual": "11.90%",
+  "previous": "12.60%"
+ },
+ {
+  "date": "2012-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2012)",
+  "actual": "9.3%",
+  "previous": "8.7%"
+ },
+ {
+  "date": "2012-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2012)",
+  "actual": "16.7%",
+  "previous": "18.3%"
+ },
+ {
+  "date": "2012-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2012)",
+  "actual": "6.2%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2012-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2012)",
+  "actual": "12.10%",
+  "previous": "11.90%"
+ },
+ {
+  "date": "2012-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2012)",
+  "actual": "10.1%",
+  "previous": "9.3%"
+ },
+ {
+  "date": "2012-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2012)",
+  "actual": "15.6%",
+  "previous": "16.7%"
+ },
+ {
+  "date": "2012-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2012)",
+  "actual": "6.1%",
+  "previous": "6.2%"
+ },
+ {
+  "date": "2012-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2012)",
+  "actual": "12.90%",
+  "previous": "12.10%"
+ },
+ {
+  "date": "2012-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2012)",
+  "actual": "10.7%",
+  "previous": "10.1%"
+ },
+ {
+  "date": "2012-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2012)",
+  "actual": "13.1%",
+  "previous": "15.6%"
+ },
+ {
+  "date": "2012-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2012)",
+  "actual": "6.3%",
+  "previous": "6.1%"
+ },
+ {
+  "date": "2012-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2012)",
+  "actual": "12.70%",
+  "previous": "12.90%"
+ },
+ {
+  "date": "2012-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2012)",
+  "actual": "11.4%",
+  "previous": "10.7%"
+ },
+ {
+  "date": "2012-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2012)",
+  "actual": "12.2%",
+  "previous": "13.1%"
+ },
+ {
+  "date": "2012-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2012)",
+  "actual": "5.9%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2012-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2012)",
+  "actual": "12.90%",
+  "previous": "12.70%"
+ },
+ {
+  "date": "2012-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2012)",
+  "actual": "11.9%",
+  "previous": "11.4%"
+ },
+ {
+  "date": "2012-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2012)",
+  "actual": "10.0%",
+  "previous": "12.2%"
+ },
+ {
+  "date": "2012-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2012)",
+  "actual": "5.7%",
+  "previous": "5.9%"
+ },
+ {
+  "date": "2012-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2012)",
+  "actual": "12.80%",
+  "previous": "12.90%"
+ },
+ {
+  "date": "2012-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2012)",
+  "actual": "12.0%",
+  "previous": "11.9%"
+ },
+ {
+  "date": "2012-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2012)",
+  "actual": "7.7%",
+  "previous": "10.0%"
+ },
+ {
+  "date": "2012-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2012)",
+  "actual": "4.8%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2012-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2012)",
+  "actual": "11.70%",
+  "previous": "12.80%"
+ },
+ {
+  "date": "2012-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2012)",
+  "actual": "11.7%",
+  "previous": "12.0%"
+ },
+ {
+  "date": "2012-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2012)",
+  "actual": "6.1%",
+  "previous": "7.7%"
+ },
+ {
+  "date": "2012-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2012)",
+  "actual": "5.4%",
+  "previous": "4.8%"
+ },
+ {
+  "date": "2012-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2012)",
+  "actual": "11.30%",
+  "previous": "11.70%"
+ },
+ {
+  "date": "2012-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2012)",
+  "actual": "11.5%",
+  "previous": "11.7%"
+ },
+ {
+  "date": "2012-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2012)",
+  "actual": "5.3%",
+  "previous": "6.1%"
+ },
+ {
+  "date": "2012-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2012)",
+  "actual": "5.4%",
+  "previous": "5.4%"
+ },
+ {
+  "date": "2012-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2012)",
+  "actual": "11.70%",
+  "previous": "11.30%"
+ },
+ {
+  "date": "2012-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2012)",
+  "actual": "11.8%",
+  "previous": "11.5%"
+ },
+ {
+  "date": "2012-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2012)",
+  "actual": "4.1%",
+  "previous": "5.3%"
+ },
+ {
+  "date": "2012-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2012)",
+  "actual": "5.5%",
+  "previous": "5.4%"
+ },
+ {
+  "date": "2012-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2012)",
+  "actual": "12.30%",
+  "previous": "11.70%"
+ },
+ {
+  "date": "2012-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2012)",
+  "actual": "12.4%",
+  "previous": "11.8%"
+ },
+ {
+  "date": "2012-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2012)",
+  "actual": "3.3%",
+  "previous": "4.1%"
+ },
+ {
+  "date": "2012-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2012)",
+  "actual": "5.7%",
+  "previous": "5.5%"
+ },
+ {
+  "date": "2012-12",
+  "country": "Ghana",
+  "event": "Inflation (2012 average)",
+  "actual": "11.2%",
+  "previous": "8.7%"
+ },
+ {
+  "date": "2012-12",
+  "country": "Kenya",
+  "event": "Inflation (2012 average)",
+  "actual": "9.4%",
+  "previous": "14.0%"
+ },
+ {
+  "date": "2012-12",
+  "country": "Nigeria",
+  "event": "Inflation (2012 average)",
+  "actual": "12.2%",
+  "previous": "10.8%"
+ },
+ {
+  "date": "2012-12",
+  "country": "South Africa",
+  "event": "Inflation (2012 average)",
+  "actual": "5.7%",
+  "previous": "5.0%"
+ },
+ {
+  "date": "2013-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2012)",
+  "actual": "12.00%",
+  "previous": "12.30%"
+ },
+ {
+  "date": "2013-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2012)",
+  "actual": "12.6%",
+  "previous": "12.4%"
+ },
+ {
+  "date": "2013-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2012)",
+  "actual": "3.2%",
+  "previous": "3.3%"
+ },
+ {
+  "date": "2013-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2012)",
+  "actual": "5.7%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2013-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2013)",
+  "actual": "9.00%",
+  "previous": "12.00%"
+ },
+ {
+  "date": "2013-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2013)",
+  "actual": "10.1%",
+  "previous": "12.6%"
+ },
+ {
+  "date": "2013-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2013)",
+  "actual": "3.7%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2013-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2013)",
+  "actual": "5.7%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2013-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2013)",
+  "actual": "9.50%",
+  "previous": "9.00%"
+ },
+ {
+  "date": "2013-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2013)",
+  "actual": "10.4%",
+  "previous": "10.1%"
+ },
+ {
+  "date": "2013-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2013)",
+  "actual": "4.5%",
+  "previous": "3.7%"
+ },
+ {
+  "date": "2013-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2013)",
+  "actual": "6.0%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2013-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2013)",
+  "actual": "8.60%",
+  "previous": "9.50%"
+ },
+ {
+  "date": "2013-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2013)",
+  "actual": "10.8%",
+  "previous": "10.4%"
+ },
+ {
+  "date": "2013-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2013)",
+  "actual": "4.1%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2013-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2013)",
+  "actual": "6.2%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2013-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2013)",
+  "actual": "9.10%",
+  "previous": "8.60%"
+ },
+ {
+  "date": "2013-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2013)",
+  "actual": "10.9%",
+  "previous": "10.8%"
+ },
+ {
+  "date": "2013-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2013)",
+  "actual": "4.1%",
+  "previous": "4.1%"
+ },
+ {
+  "date": "2013-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2013)",
+  "actual": "5.8%",
+  "previous": "6.2%"
+ },
+ {
+  "date": "2013-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2013)",
+  "actual": "9.00%",
+  "previous": "9.10%"
+ },
+ {
+  "date": "2013-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2013)",
+  "actual": "11.0%",
+  "previous": "10.9%"
+ },
+ {
+  "date": "2013-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2013)",
+  "actual": "4.1%",
+  "previous": "4.1%"
+ },
+ {
+  "date": "2013-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2013)",
+  "actual": "5.6%",
+  "previous": "5.8%"
+ },
+ {
+  "date": "2013-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2013)",
+  "actual": "8.40%",
+  "previous": "9.00%"
+ },
+ {
+  "date": "2013-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2013)",
+  "actual": "11.6%",
+  "previous": "11.0%"
+ },
+ {
+  "date": "2013-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2013)",
+  "actual": "4.9%",
+  "previous": "4.1%"
+ },
+ {
+  "date": "2013-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2013)",
+  "actual": "5.4%",
+  "previous": "5.6%"
+ },
+ {
+  "date": "2013-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2013)",
+  "actual": "8.70%",
+  "previous": "8.40%"
+ },
+ {
+  "date": "2013-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2013)",
+  "actual": "11.8%",
+  "previous": "11.6%"
+ },
+ {
+  "date": "2013-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2013)",
+  "actual": "6.0%",
+  "previous": "4.9%"
+ },
+ {
+  "date": "2013-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2013)",
+  "actual": "6.5%",
+  "previous": "5.4%"
+ },
+ {
+  "date": "2013-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2013)",
+  "actual": "8.20%",
+  "previous": "8.70%"
+ },
+ {
+  "date": "2013-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2013)",
+  "actual": "11.5%",
+  "previous": "11.8%"
+ },
+ {
+  "date": "2013-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2013)",
+  "actual": "6.7%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2013-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2013)",
+  "actual": "6.2%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2013-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2013)",
+  "actual": "8.00%",
+  "previous": "8.20%"
+ },
+ {
+  "date": "2013-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2013)",
+  "actual": "11.9%",
+  "previous": "11.5%"
+ },
+ {
+  "date": "2013-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2013)",
+  "actual": "8.3%",
+  "previous": "6.7%"
+ },
+ {
+  "date": "2013-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2013)",
+  "actual": "6.0%",
+  "previous": "6.2%"
+ },
+ {
+  "date": "2013-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2013)",
+  "actual": "7.80%",
+  "previous": "8.00%"
+ },
+ {
+  "date": "2013-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2013)",
+  "actual": "13.1%",
+  "previous": "11.9%"
+ },
+ {
+  "date": "2013-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2013)",
+  "actual": "7.8%",
+  "previous": "8.3%"
+ },
+ {
+  "date": "2013-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2013)",
+  "actual": "5.4%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2013-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2013)",
+  "actual": "7.90%",
+  "previous": "7.80%"
+ },
+ {
+  "date": "2013-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2013)",
+  "actual": "13.2%",
+  "previous": "13.1%"
+ },
+ {
+  "date": "2013-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2013)",
+  "actual": "7.4%",
+  "previous": "7.8%"
+ },
+ {
+  "date": "2013-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2013)",
+  "actual": "5.4%",
+  "previous": "5.4%"
+ },
+ {
+  "date": "2013-12",
+  "country": "Ghana",
+  "event": "Inflation (2013 average)",
+  "actual": "11.7%",
+  "previous": "11.2%"
+ },
+ {
+  "date": "2013-12",
+  "country": "Kenya",
+  "event": "Inflation (2013 average)",
+  "actual": "5.7%",
+  "previous": "9.4%"
+ },
+ {
+  "date": "2013-12",
+  "country": "Nigeria",
+  "event": "Inflation (2013 average)",
+  "actual": "8.5%",
+  "previous": "12.2%"
+ },
+ {
+  "date": "2013-12",
+  "country": "South Africa",
+  "event": "Inflation (2013 average)",
+  "actual": "5.8%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2014-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2013)",
+  "actual": "8.00%",
+  "previous": "7.90%"
+ },
+ {
+  "date": "2014-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2013)",
+  "actual": "13.5%",
+  "previous": "13.2%"
+ },
+ {
+  "date": "2014-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2013)",
+  "actual": "7.1%",
+  "previous": "7.4%"
+ },
+ {
+  "date": "2014-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2013)",
+  "actual": "5.2%",
+  "previous": "5.4%"
+ },
+ {
+  "date": "2014-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2014)",
+  "actual": "8.00%",
+  "previous": "8.00%"
+ },
+ {
+  "date": "2014-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2014)",
+  "actual": "13.8%",
+  "previous": "13.5%"
+ },
+ {
+  "date": "2014-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2014)",
+  "actual": "7.2%",
+  "previous": "7.1%"
+ },
+ {
+  "date": "2014-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2014)",
+  "actual": "5.6%",
+  "previous": "5.2%"
+ },
+ {
+  "date": "2014-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2014)",
+  "actual": "7.70%",
+  "previous": "8.00%"
+ },
+ {
+  "date": "2014-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2014)",
+  "actual": "14.0%",
+  "previous": "13.8%"
+ },
+ {
+  "date": "2014-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2014)",
+  "actual": "6.9%",
+  "previous": "7.2%"
+ },
+ {
+  "date": "2014-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2014)",
+  "actual": "5.9%",
+  "previous": "5.6%"
+ },
+ {
+  "date": "2014-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2014)",
+  "actual": "7.80%",
+  "previous": "7.70%"
+ },
+ {
+  "date": "2014-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2014)",
+  "actual": "14.5%",
+  "previous": "14.0%"
+ },
+ {
+  "date": "2014-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2014)",
+  "actual": "6.3%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2014-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2014)",
+  "actual": "5.8%",
+  "previous": "5.9%"
+ },
+ {
+  "date": "2014-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2014)",
+  "actual": "7.90%",
+  "previous": "7.80%"
+ },
+ {
+  "date": "2014-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2014)",
+  "actual": "14.7%",
+  "previous": "14.5%"
+ },
+ {
+  "date": "2014-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2014)",
+  "actual": "6.4%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2014-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2014)",
+  "actual": "6.3%",
+  "previous": "5.8%"
+ },
+ {
+  "date": "2014-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2014)",
+  "actual": "8.00%",
+  "previous": "7.90%"
+ },
+ {
+  "date": "2014-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2014)",
+  "actual": "14.8%",
+  "previous": "14.7%"
+ },
+ {
+  "date": "2014-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2014)",
+  "actual": "7.3%",
+  "previous": "6.4%"
+ },
+ {
+  "date": "2014-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2014)",
+  "actual": "6.7%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2014-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2014)",
+  "actual": "8.20%",
+  "previous": "8.00%"
+ },
+ {
+  "date": "2014-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2014)",
+  "actual": "15.0%",
+  "previous": "14.8%"
+ },
+ {
+  "date": "2014-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2014)",
+  "actual": "7.4%",
+  "previous": "7.3%"
+ },
+ {
+  "date": "2014-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2014)",
+  "actual": "6.8%",
+  "previous": "6.7%"
+ },
+ {
+  "date": "2014-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2014)",
+  "actual": "8.30%",
+  "previous": "8.20%"
+ },
+ {
+  "date": "2014-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2014)",
+  "actual": "15.3%",
+  "previous": "15.0%"
+ },
+ {
+  "date": "2014-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2014)",
+  "actual": "7.7%",
+  "previous": "7.4%"
+ },
+ {
+  "date": "2014-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2014)",
+  "actual": "6.6%",
+  "previous": "6.8%"
+ },
+ {
+  "date": "2014-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2014)",
+  "actual": "8.50%",
+  "previous": "8.30%"
+ },
+ {
+  "date": "2014-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2014)",
+  "actual": "15.9%",
+  "previous": "15.3%"
+ },
+ {
+  "date": "2014-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2014)",
+  "actual": "8.4%",
+  "previous": "7.7%"
+ },
+ {
+  "date": "2014-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2014)",
+  "actual": "6.6%",
+  "previous": "6.6%"
+ },
+ {
+  "date": "2014-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2014)",
+  "actual": "8.30%",
+  "previous": "8.50%"
+ },
+ {
+  "date": "2014-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2014)",
+  "actual": "16.5%",
+  "previous": "15.9%"
+ },
+ {
+  "date": "2014-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2014)",
+  "actual": "6.6%",
+  "previous": "8.4%"
+ },
+ {
+  "date": "2014-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2014)",
+  "actual": "6.0%",
+  "previous": "6.6%"
+ },
+ {
+  "date": "2014-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2014)",
+  "actual": "8.10%",
+  "previous": "8.30%"
+ },
+ {
+  "date": "2014-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2014)",
+  "actual": "16.9%",
+  "previous": "16.5%"
+ },
+ {
+  "date": "2014-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2014)",
+  "actual": "6.4%",
+  "previous": "6.6%"
+ },
+ {
+  "date": "2014-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2014)",
+  "actual": "6.0%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2014-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2014)",
+  "actual": "7.90%",
+  "previous": "8.10%"
+ },
+ {
+  "date": "2014-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2014)",
+  "actual": "17.0%",
+  "previous": "16.9%"
+ },
+ {
+  "date": "2014-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2014)",
+  "actual": "6.1%",
+  "previous": "6.4%"
+ },
+ {
+  "date": "2014-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2014)",
+  "actual": "5.8%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2014-12",
+  "country": "Ghana",
+  "event": "Inflation (2014 average)",
+  "actual": "15.5%",
+  "previous": "11.7%"
+ },
+ {
+  "date": "2014-12",
+  "country": "Kenya",
+  "event": "Inflation (2014 average)",
+  "actual": "6.9%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2014-12",
+  "country": "Nigeria",
+  "event": "Inflation (2014 average)",
+  "actual": "8.0%",
+  "previous": "8.5%"
+ },
+ {
+  "date": "2014-12",
+  "country": "South Africa",
+  "event": "Inflation (2014 average)",
+  "actual": "6.1%",
+  "previous": "5.8%"
+ },
+ {
+  "date": "2015-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2014)",
+  "actual": "8.00%",
+  "previous": "7.90%"
+ },
+ {
+  "date": "2015-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2014)",
+  "actual": "17.0%",
+  "previous": "17.0%"
+ },
+ {
+  "date": "2015-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2014)",
+  "actual": "6.0%",
+  "previous": "6.1%"
+ },
+ {
+  "date": "2015-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2014)",
+  "actual": "5.5%",
+  "previous": "5.8%"
+ },
+ {
+  "date": "2015-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2015)",
+  "actual": "8.20%",
+  "previous": "8.00%"
+ },
+ {
+  "date": "2015-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2015)",
+  "actual": "16.4%",
+  "previous": "17.0%"
+ },
+ {
+  "date": "2015-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2015)",
+  "actual": "5.5%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2015-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2015)",
+  "actual": "4.6%",
+  "previous": "5.5%"
+ },
+ {
+  "date": "2015-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2015)",
+  "actual": "8.40%",
+  "previous": "8.20%"
+ },
+ {
+  "date": "2015-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2015)",
+  "actual": "16.5%",
+  "previous": "16.4%"
+ },
+ {
+  "date": "2015-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2015)",
+  "actual": "5.6%",
+  "previous": "5.5%"
+ },
+ {
+  "date": "2015-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2015)",
+  "actual": "4.0%",
+  "previous": "4.6%"
+ },
+ {
+  "date": "2015-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2015)",
+  "actual": "8.50%",
+  "previous": "8.40%"
+ },
+ {
+  "date": "2015-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2015)",
+  "actual": "16.6%",
+  "previous": "16.5%"
+ },
+ {
+  "date": "2015-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2015)",
+  "actual": "6.3%",
+  "previous": "5.6%"
+ },
+ {
+  "date": "2015-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2015)",
+  "actual": "4.2%",
+  "previous": "4.0%"
+ },
+ {
+  "date": "2015-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2015)",
+  "actual": "8.70%",
+  "previous": "8.50%"
+ },
+ {
+  "date": "2015-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2015)",
+  "actual": "16.8%",
+  "previous": "16.6%"
+ },
+ {
+  "date": "2015-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2015)",
+  "actual": "7.1%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2015-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2015)",
+  "actual": "4.5%",
+  "previous": "4.2%"
+ },
+ {
+  "date": "2015-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2015)",
+  "actual": "9.00%",
+  "previous": "8.70%"
+ },
+ {
+  "date": "2015-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2015)",
+  "actual": "16.9%",
+  "previous": "16.8%"
+ },
+ {
+  "date": "2015-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2015)",
+  "actual": "6.9%",
+  "previous": "7.1%"
+ },
+ {
+  "date": "2015-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2015)",
+  "actual": "4.4%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2015-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2015)",
+  "actual": "9.20%",
+  "previous": "9.00%"
+ },
+ {
+  "date": "2015-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2015)",
+  "actual": "17.1%",
+  "previous": "16.9%"
+ },
+ {
+  "date": "2015-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2015)",
+  "actual": "7.0%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2015-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2015)",
+  "actual": "4.6%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2015-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2015)",
+  "actual": "9.20%",
+  "previous": "9.20%"
+ },
+ {
+  "date": "2015-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2015)",
+  "actual": "17.9%",
+  "previous": "17.1%"
+ },
+ {
+  "date": "2015-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2015)",
+  "actual": "6.6%",
+  "previous": "7.0%"
+ },
+ {
+  "date": "2015-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2015)",
+  "actual": "4.7%",
+  "previous": "4.6%"
+ },
+ {
+  "date": "2015-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2015)",
+  "actual": "9.30%",
+  "previous": "9.20%"
+ },
+ {
+  "date": "2015-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2015)",
+  "actual": "17.3%",
+  "previous": "17.9%"
+ },
+ {
+  "date": "2015-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2015)",
+  "actual": "5.8%",
+  "previous": "6.6%"
+ },
+ {
+  "date": "2015-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2015)",
+  "actual": "4.4%",
+  "previous": "4.7%"
+ },
+ {
+  "date": "2015-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2015)",
+  "actual": "9.40%",
+  "previous": "9.30%"
+ },
+ {
+  "date": "2015-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2015)",
+  "actual": "17.4%",
+  "previous": "17.3%"
+ },
+ {
+  "date": "2015-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2015)",
+  "actual": "6.0%",
+  "previous": "5.8%"
+ },
+ {
+  "date": "2015-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2015)",
+  "actual": "4.4%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2015-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2015)",
+  "actual": "9.30%",
+  "previous": "9.40%"
+ },
+ {
+  "date": "2015-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2015)",
+  "actual": "17.4%",
+  "previous": "17.4%"
+ },
+ {
+  "date": "2015-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2015)",
+  "actual": "6.7%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2015-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2015)",
+  "actual": "4.5%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2015-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2015)",
+  "actual": "9.37%",
+  "previous": "9.30%"
+ },
+ {
+  "date": "2015-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2015)",
+  "actual": "17.6%",
+  "previous": "17.4%"
+ },
+ {
+  "date": "2015-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2015)",
+  "actual": "7.3%",
+  "previous": "6.7%"
+ },
+ {
+  "date": "2015-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2015)",
+  "actual": "4.7%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2015-12",
+  "country": "Ghana",
+  "event": "Inflation (2015 average)",
+  "actual": "17.1%",
+  "previous": "15.5%"
+ },
+ {
+  "date": "2015-12",
+  "country": "Kenya",
+  "event": "Inflation (2015 average)",
+  "actual": "6.6%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2015-12",
+  "country": "Nigeria",
+  "event": "Inflation (2015 average)",
+  "actual": "9.0%",
+  "previous": "8.0%"
+ },
+ {
+  "date": "2015-12",
+  "country": "South Africa",
+  "event": "Inflation (2015 average)",
+  "actual": "4.5%",
+  "previous": "6.1%"
+ },
+ {
+  "date": "2016-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2015)",
+  "actual": "9.55%",
+  "previous": "9.37%"
+ },
+ {
+  "date": "2016-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2015)",
+  "actual": "17.7%",
+  "previous": "17.6%"
+ },
+ {
+  "date": "2016-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2015)",
+  "actual": "8.0%",
+  "previous": "7.3%"
+ },
+ {
+  "date": "2016-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2015)",
+  "actual": "5.2%",
+  "previous": "4.7%"
+ },
+ {
+  "date": "2016-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2016)",
+  "actual": "9.62%",
+  "previous": "9.55%"
+ },
+ {
+  "date": "2016-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2016)",
+  "actual": "19.0%",
+  "previous": "17.7%"
+ },
+ {
+  "date": "2016-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2016)",
+  "actual": "7.8%",
+  "previous": "8.0%"
+ },
+ {
+  "date": "2016-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2016)",
+  "actual": "6.2%",
+  "previous": "5.2%"
+ },
+ {
+  "date": "2016-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2016)",
+  "actual": "11.38%",
+  "previous": "9.62%"
+ },
+ {
+  "date": "2016-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2016)",
+  "actual": "18.5%",
+  "previous": "19.0%"
+ },
+ {
+  "date": "2016-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2016)",
+  "actual": "6.8%",
+  "previous": "7.8%"
+ },
+ {
+  "date": "2016-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2016)",
+  "actual": "6.9%",
+  "previous": "6.2%"
+ },
+ {
+  "date": "2016-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2016)",
+  "actual": "12.77%",
+  "previous": "11.38%"
+ },
+ {
+  "date": "2016-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2016)",
+  "actual": "19.2%",
+  "previous": "18.5%"
+ },
+ {
+  "date": "2016-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2016)",
+  "actual": "6.5%",
+  "previous": "6.8%"
+ },
+ {
+  "date": "2016-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2016)",
+  "actual": "6.5%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2016-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2016)",
+  "actual": "13.72%",
+  "previous": "12.77%"
+ },
+ {
+  "date": "2016-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2016)",
+  "actual": "18.7%",
+  "previous": "19.2%"
+ },
+ {
+  "date": "2016-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2016)",
+  "actual": "5.3%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2016-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2016)",
+  "actual": "6.5%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2016-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2016)",
+  "actual": "15.58%",
+  "previous": "13.72%"
+ },
+ {
+  "date": "2016-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2016)",
+  "actual": "18.9%",
+  "previous": "18.7%"
+ },
+ {
+  "date": "2016-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2016)",
+  "actual": "5.0%",
+  "previous": "5.3%"
+ },
+ {
+  "date": "2016-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2016)",
+  "actual": "6.5%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2016-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2016)",
+  "actual": "16.48%",
+  "previous": "15.58%"
+ },
+ {
+  "date": "2016-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2016)",
+  "actual": "18.4%",
+  "previous": "18.9%"
+ },
+ {
+  "date": "2016-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2016)",
+  "actual": "5.8%",
+  "previous": "5.0%"
+ },
+ {
+  "date": "2016-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2016)",
+  "actual": "6.6%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2016-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2016)",
+  "actual": "17.13%",
+  "previous": "16.48%"
+ },
+ {
+  "date": "2016-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2016)",
+  "actual": "16.7%",
+  "previous": "18.4%"
+ },
+ {
+  "date": "2016-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2016)",
+  "actual": "6.4%",
+  "previous": "5.8%"
+ },
+ {
+  "date": "2016-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2016)",
+  "actual": "6.5%",
+  "previous": "6.6%"
+ },
+ {
+  "date": "2016-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2016)",
+  "actual": "17.61%",
+  "previous": "17.13%"
+ },
+ {
+  "date": "2016-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2016)",
+  "actual": "16.9%",
+  "previous": "16.7%"
+ },
+ {
+  "date": "2016-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2016)",
+  "actual": "6.3%",
+  "previous": "6.4%"
+ },
+ {
+  "date": "2016-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2016)",
+  "actual": "6.4%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2016-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2016)",
+  "actual": "17.85%",
+  "previous": "17.61%"
+ },
+ {
+  "date": "2016-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2016)",
+  "actual": "17.2%",
+  "previous": "16.9%"
+ },
+ {
+  "date": "2016-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2016)",
+  "actual": "6.3%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2016-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2016)",
+  "actual": "6.5%",
+  "previous": "6.4%"
+ },
+ {
+  "date": "2016-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2016)",
+  "actual": "18.33%",
+  "previous": "17.85%"
+ },
+ {
+  "date": "2016-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2016)",
+  "actual": "15.8%",
+  "previous": "17.2%"
+ },
+ {
+  "date": "2016-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2016)",
+  "actual": "6.5%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2016-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2016)",
+  "actual": "6.7%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2016-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2016)",
+  "actual": "18.48%",
+  "previous": "18.33%"
+ },
+ {
+  "date": "2016-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2016)",
+  "actual": "15.5%",
+  "previous": "15.8%"
+ },
+ {
+  "date": "2016-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2016)",
+  "actual": "6.7%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2016-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2016)",
+  "actual": "7.0%",
+  "previous": "6.7%"
+ },
+ {
+  "date": "2016-12",
+  "country": "Ghana",
+  "event": "Inflation (2016 average)",
+  "actual": "17.5%",
+  "previous": "17.1%"
+ },
+ {
+  "date": "2016-12",
+  "country": "Kenya",
+  "event": "Inflation (2016 average)",
+  "actual": "6.3%",
+  "previous": "6.6%"
+ },
+ {
+  "date": "2016-12",
+  "country": "Nigeria",
+  "event": "Inflation (2016 average)",
+  "actual": "15.7%",
+  "previous": "9.0%"
+ },
+ {
+  "date": "2016-12",
+  "country": "South Africa",
+  "event": "Inflation (2016 average)",
+  "actual": "6.6%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2017-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2016)",
+  "actual": "18.55%",
+  "previous": "18.48%"
+ },
+ {
+  "date": "2017-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2016)",
+  "actual": "15.4%",
+  "previous": "15.5%"
+ },
+ {
+  "date": "2017-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2016)",
+  "actual": "6.3%",
+  "previous": "6.7%"
+ },
+ {
+  "date": "2017-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2016)",
+  "actual": "6.9%",
+  "previous": "7.0%"
+ },
+ {
+  "date": "2017-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2017)",
+  "actual": "18.72%",
+  "previous": "18.55%"
+ },
+ {
+  "date": "2017-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2017)",
+  "actual": "13.3%",
+  "previous": "15.4%"
+ },
+ {
+  "date": "2017-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2017)",
+  "actual": "7.0%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2017-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2017)",
+  "actual": "6.9%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2017-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2017)",
+  "actual": "17.78%",
+  "previous": "18.72%"
+ },
+ {
+  "date": "2017-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2017)",
+  "actual": "13.2%",
+  "previous": "13.3%"
+ },
+ {
+  "date": "2017-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2017)",
+  "actual": "9.3%",
+  "previous": "7.0%"
+ },
+ {
+  "date": "2017-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2017)",
+  "actual": "6.5%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2017-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2017)",
+  "actual": "17.26%",
+  "previous": "17.78%"
+ },
+ {
+  "date": "2017-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2017)",
+  "actual": "12.8%",
+  "previous": "13.2%"
+ },
+ {
+  "date": "2017-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2017)",
+  "actual": "10.3%",
+  "previous": "9.3%"
+ },
+ {
+  "date": "2017-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2017)",
+  "actual": "6.1%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2017-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2017)",
+  "actual": "17.24%",
+  "previous": "17.26%"
+ },
+ {
+  "date": "2017-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2017)",
+  "actual": "13.0%",
+  "previous": "12.8%"
+ },
+ {
+  "date": "2017-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2017)",
+  "actual": "11.5%",
+  "previous": "10.3%"
+ },
+ {
+  "date": "2017-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2017)",
+  "actual": "5.3%",
+  "previous": "6.1%"
+ },
+ {
+  "date": "2017-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2017)",
+  "actual": "16.25%",
+  "previous": "17.24%"
+ },
+ {
+  "date": "2017-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2017)",
+  "actual": "12.6%",
+  "previous": "13.0%"
+ },
+ {
+  "date": "2017-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2017)",
+  "actual": "11.7%",
+  "previous": "11.5%"
+ },
+ {
+  "date": "2017-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2017)",
+  "actual": "5.3%",
+  "previous": "5.3%"
+ },
+ {
+  "date": "2017-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2017)",
+  "actual": "16.10%",
+  "previous": "16.25%"
+ },
+ {
+  "date": "2017-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2017)",
+  "actual": "12.1%",
+  "previous": "12.6%"
+ },
+ {
+  "date": "2017-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2017)",
+  "actual": "9.2%",
+  "previous": "11.7%"
+ },
+ {
+  "date": "2017-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2017)",
+  "actual": "5.0%",
+  "previous": "5.3%"
+ },
+ {
+  "date": "2017-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2017)",
+  "actual": "16.05%",
+  "previous": "16.10%"
+ },
+ {
+  "date": "2017-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2017)",
+  "actual": "11.9%",
+  "previous": "12.1%"
+ },
+ {
+  "date": "2017-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2017)",
+  "actual": "7.5%",
+  "previous": "9.2%"
+ },
+ {
+  "date": "2017-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2017)",
+  "actual": "4.2%",
+  "previous": "5.0%"
+ },
+ {
+  "date": "2017-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2017)",
+  "actual": "16.01%",
+  "previous": "16.05%"
+ },
+ {
+  "date": "2017-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2017)",
+  "actual": "12.3%",
+  "previous": "11.9%"
+ },
+ {
+  "date": "2017-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2017)",
+  "actual": "8.0%",
+  "previous": "7.5%"
+ },
+ {
+  "date": "2017-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2017)",
+  "actual": "4.5%",
+  "previous": "4.2%"
+ },
+ {
+  "date": "2017-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2017)",
+  "actual": "15.98%",
+  "previous": "16.01%"
+ },
+ {
+  "date": "2017-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2017)",
+  "actual": "12.2%",
+  "previous": "12.3%"
+ },
+ {
+  "date": "2017-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2017)",
+  "actual": "7.1%",
+  "previous": "8.0%"
+ },
+ {
+  "date": "2017-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2017)",
+  "actual": "4.8%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2017-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2017)",
+  "actual": "15.91%",
+  "previous": "15.98%"
+ },
+ {
+  "date": "2017-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2017)",
+  "actual": "11.6%",
+  "previous": "12.2%"
+ },
+ {
+  "date": "2017-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2017)",
+  "actual": "5.7%",
+  "previous": "7.1%"
+ },
+ {
+  "date": "2017-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2017)",
+  "actual": "4.8%",
+  "previous": "4.8%"
+ },
+ {
+  "date": "2017-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2017)",
+  "actual": "15.90%",
+  "previous": "15.91%"
+ },
+ {
+  "date": "2017-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2017)",
+  "actual": "11.7%",
+  "previous": "11.6%"
+ },
+ {
+  "date": "2017-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2017)",
+  "actual": "4.7%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2017-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2017)",
+  "actual": "4.3%",
+  "previous": "4.8%"
+ },
+ {
+  "date": "2017-12",
+  "country": "Ghana",
+  "event": "Inflation (2017 average)",
+  "actual": "12.4%",
+  "previous": "17.5%"
+ },
+ {
+  "date": "2017-12",
+  "country": "Kenya",
+  "event": "Inflation (2017 average)",
+  "actual": "8.0%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2017-12",
+  "country": "Nigeria",
+  "event": "Inflation (2017 average)",
+  "actual": "16.5%",
+  "previous": "15.7%"
+ },
+ {
+  "date": "2017-12",
+  "country": "South Africa",
+  "event": "Inflation (2017 average)",
+  "actual": "5.2%",
+  "previous": "6.6%"
+ },
+ {
+  "date": "2018-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2017)",
+  "actual": "15.37%",
+  "previous": "15.90%"
+ },
+ {
+  "date": "2018-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2017)",
+  "actual": "11.8%",
+  "previous": "11.7%"
+ },
+ {
+  "date": "2018-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2017)",
+  "actual": "4.5%",
+  "previous": "4.7%"
+ },
+ {
+  "date": "2018-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2017)",
+  "actual": "4.5%",
+  "previous": "4.3%"
+ },
+ {
+  "date": "2018-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2018)",
+  "actual": "15.13%",
+  "previous": "15.37%"
+ },
+ {
+  "date": "2018-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2018)",
+  "actual": "10.3%",
+  "previous": "11.8%"
+ },
+ {
+  "date": "2018-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2018)",
+  "actual": "4.8%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2018-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2018)",
+  "actual": "4.3%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2018-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2018)",
+  "actual": "14.33%",
+  "previous": "15.13%"
+ },
+ {
+  "date": "2018-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2018)",
+  "actual": "9.9%",
+  "previous": "10.3%"
+ },
+ {
+  "date": "2018-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2018)",
+  "actual": "4.5%",
+  "previous": "4.8%"
+ },
+ {
+  "date": "2018-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2018)",
+  "actual": "3.8%",
+  "previous": "4.3%"
+ },
+ {
+  "date": "2018-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2018)",
+  "actual": "13.34%",
+  "previous": "14.33%"
+ },
+ {
+  "date": "2018-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2018)",
+  "actual": "9.0%",
+  "previous": "9.9%"
+ },
+ {
+  "date": "2018-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2018)",
+  "actual": "4.2%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2018-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2018)",
+  "actual": "3.7%",
+  "previous": "3.8%"
+ },
+ {
+  "date": "2018-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2018)",
+  "actual": "12.48%",
+  "previous": "13.34%"
+ },
+ {
+  "date": "2018-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2018)",
+  "actual": "8.0%",
+  "previous": "9.0%"
+ },
+ {
+  "date": "2018-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2018)",
+  "actual": "3.7%",
+  "previous": "4.2%"
+ },
+ {
+  "date": "2018-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2018)",
+  "actual": "4.2%",
+  "previous": "3.7%"
+ },
+ {
+  "date": "2018-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2018)",
+  "actual": "11.61%",
+  "previous": "12.48%"
+ },
+ {
+  "date": "2018-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2018)",
+  "actual": "7.8%",
+  "previous": "8.0%"
+ },
+ {
+  "date": "2018-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2018)",
+  "actual": "4.0%",
+  "previous": "3.7%"
+ },
+ {
+  "date": "2018-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2018)",
+  "actual": "4.4%",
+  "previous": "4.2%"
+ },
+ {
+  "date": "2018-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2018)",
+  "actual": "11.23%",
+  "previous": "11.61%"
+ },
+ {
+  "date": "2018-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2018)",
+  "actual": "7.5%",
+  "previous": "7.8%"
+ },
+ {
+  "date": "2018-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2018)",
+  "actual": "4.3%",
+  "previous": "4.0%"
+ },
+ {
+  "date": "2018-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2018)",
+  "actual": "4.3%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2018-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2018)",
+  "actual": "11.14%",
+  "previous": "11.23%"
+ },
+ {
+  "date": "2018-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2018)",
+  "actual": "7.2%",
+  "previous": "7.5%"
+ },
+ {
+  "date": "2018-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2018)",
+  "actual": "4.4%",
+  "previous": "4.3%"
+ },
+ {
+  "date": "2018-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2018)",
+  "actual": "5.0%",
+  "previous": "4.3%"
+ },
+ {
+  "date": "2018-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2018)",
+  "actual": "11.23%",
+  "previous": "11.14%"
+ },
+ {
+  "date": "2018-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2018)",
+  "actual": "7.6%",
+  "previous": "7.2%"
+ },
+ {
+  "date": "2018-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2018)",
+  "actual": "4.0%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2018-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2018)",
+  "actual": "4.8%",
+  "previous": "5.0%"
+ },
+ {
+  "date": "2018-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2018)",
+  "actual": "11.28%",
+  "previous": "11.23%"
+ },
+ {
+  "date": "2018-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2018)",
+  "actual": "7.7%",
+  "previous": "7.6%"
+ },
+ {
+  "date": "2018-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2018)",
+  "actual": "5.7%",
+  "previous": "4.0%"
+ },
+ {
+  "date": "2018-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2018)",
+  "actual": "4.9%",
+  "previous": "4.8%"
+ },
+ {
+  "date": "2018-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2018)",
+  "actual": "11.26%",
+  "previous": "11.28%"
+ },
+ {
+  "date": "2018-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2018)",
+  "actual": "7.0%",
+  "previous": "7.7%"
+ },
+ {
+  "date": "2018-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2018)",
+  "actual": "5.5%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2018-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2018)",
+  "actual": "5.0%",
+  "previous": "4.9%"
+ },
+ {
+  "date": "2018-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2018)",
+  "actual": "11.28%",
+  "previous": "11.26%"
+ },
+ {
+  "date": "2018-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2018)",
+  "actual": "6.3%",
+  "previous": "7.0%"
+ },
+ {
+  "date": "2018-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2018)",
+  "actual": "5.6%",
+  "previous": "5.5%"
+ },
+ {
+  "date": "2018-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2018)",
+  "actual": "5.1%",
+  "previous": "5.0%"
+ },
+ {
+  "date": "2018-12",
+  "country": "Ghana",
+  "event": "Inflation (2018 average)",
+  "actual": "7.8%",
+  "previous": "12.4%"
+ },
+ {
+  "date": "2018-12",
+  "country": "Kenya",
+  "event": "Inflation (2018 average)",
+  "actual": "4.7%",
+  "previous": "8.0%"
+ },
+ {
+  "date": "2018-12",
+  "country": "Nigeria",
+  "event": "Inflation (2018 average)",
+  "actual": "12.1%",
+  "previous": "16.5%"
+ },
+ {
+  "date": "2018-12",
+  "country": "South Africa",
+  "event": "Inflation (2018 average)",
+  "actual": "4.5%",
+  "previous": "5.2%"
+ },
+ {
+  "date": "2019-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2018)",
+  "actual": "11.44%",
+  "previous": "11.28%"
+ },
+ {
+  "date": "2019-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2018)",
+  "actual": "5.8%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2019-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2018)",
+  "actual": "5.7%",
+  "previous": "5.6%"
+ },
+ {
+  "date": "2019-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2018)",
+  "actual": "4.6%",
+  "previous": "5.1%"
+ },
+ {
+  "date": "2019-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2019)",
+  "actual": "11.37%",
+  "previous": "11.44%"
+ },
+ {
+  "date": "2019-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2019)",
+  "actual": "5.9%",
+  "previous": "5.8%"
+ },
+ {
+  "date": "2019-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2019)",
+  "actual": "4.7%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2019-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2019)",
+  "actual": "3.8%",
+  "previous": "4.6%"
+ },
+ {
+  "date": "2019-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2019)",
+  "actual": "11.31%",
+  "previous": "11.37%"
+ },
+ {
+  "date": "2019-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2019)",
+  "actual": "6.1%",
+  "previous": "5.9%"
+ },
+ {
+  "date": "2019-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2019)",
+  "actual": "4.1%",
+  "previous": "4.7%"
+ },
+ {
+  "date": "2019-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2019)",
+  "actual": "4.1%",
+  "previous": "3.8%"
+ },
+ {
+  "date": "2019-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2019)",
+  "actual": "11.25%",
+  "previous": "11.31%"
+ },
+ {
+  "date": "2019-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2019)",
+  "actual": "6.5%",
+  "previous": "6.1%"
+ },
+ {
+  "date": "2019-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2019)",
+  "actual": "4.3%",
+  "previous": "4.1%"
+ },
+ {
+  "date": "2019-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2019)",
+  "actual": "4.5%",
+  "previous": "4.1%"
+ },
+ {
+  "date": "2019-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2019)",
+  "actual": "11.37%",
+  "previous": "11.25%"
+ },
+ {
+  "date": "2019-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2019)",
+  "actual": "6.5%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2019-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2019)",
+  "actual": "3.7%",
+  "previous": "4.3%"
+ },
+ {
+  "date": "2019-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2019)",
+  "actual": "4.3%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2019-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2019)",
+  "actual": "11.40%",
+  "previous": "11.37%"
+ },
+ {
+  "date": "2019-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2019)",
+  "actual": "7.0%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2019-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2019)",
+  "actual": "3.5%",
+  "previous": "3.7%"
+ },
+ {
+  "date": "2019-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2019)",
+  "actual": "4.4%",
+  "previous": "4.3%"
+ },
+ {
+  "date": "2019-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2019)",
+  "actual": "11.22%",
+  "previous": "11.40%"
+ },
+ {
+  "date": "2019-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2019)",
+  "actual": "7.5%",
+  "previous": "7.0%"
+ },
+ {
+  "date": "2019-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2019)",
+  "actual": "4.8%",
+  "previous": "3.5%"
+ },
+ {
+  "date": "2019-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2019)",
+  "actual": "4.4%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2019-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2019)",
+  "actual": "11.08%",
+  "previous": "11.22%"
+ },
+ {
+  "date": "2019-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2019)",
+  "actual": "7.5%",
+  "previous": "7.5%"
+ },
+ {
+  "date": "2019-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2019)",
+  "actual": "6.1%",
+  "previous": "4.8%"
+ },
+ {
+  "date": "2019-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2019)",
+  "actual": "4.0%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2019-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2019)",
+  "actual": "11.02%",
+  "previous": "11.08%"
+ },
+ {
+  "date": "2019-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2019)",
+  "actual": "7.7%",
+  "previous": "7.5%"
+ },
+ {
+  "date": "2019-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2019)",
+  "actual": "6.0%",
+  "previous": "6.1%"
+ },
+ {
+  "date": "2019-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2019)",
+  "actual": "4.4%",
+  "previous": "4.0%"
+ },
+ {
+  "date": "2019-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2019)",
+  "actual": "11.24%",
+  "previous": "11.02%"
+ },
+ {
+  "date": "2019-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2019)",
+  "actual": "7.5%",
+  "previous": "7.7%"
+ },
+ {
+  "date": "2019-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2019)",
+  "actual": "5.1%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2019-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2019)",
+  "actual": "4.1%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2019-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2019)",
+  "actual": "11.61%",
+  "previous": "11.24%"
+ },
+ {
+  "date": "2019-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2019)",
+  "actual": "7.6%",
+  "previous": "7.5%"
+ },
+ {
+  "date": "2019-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2019)",
+  "actual": "6.3%",
+  "previous": "5.1%"
+ },
+ {
+  "date": "2019-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2019)",
+  "actual": "3.6%",
+  "previous": "4.1%"
+ },
+ {
+  "date": "2019-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2019)",
+  "actual": "11.85%",
+  "previous": "11.61%"
+ },
+ {
+  "date": "2019-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2019)",
+  "actual": "8.0%",
+  "previous": "7.6%"
+ },
+ {
+  "date": "2019-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2019)",
+  "actual": "7.1%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2019-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2019)",
+  "actual": "3.6%",
+  "previous": "3.6%"
+ },
+ {
+  "date": "2019-12",
+  "country": "Ghana",
+  "event": "Inflation (2019 average)",
+  "actual": "7.1%",
+  "previous": "7.8%"
+ },
+ {
+  "date": "2019-12",
+  "country": "Kenya",
+  "event": "Inflation (2019 average)",
+  "actual": "5.2%",
+  "previous": "4.7%"
+ },
+ {
+  "date": "2019-12",
+  "country": "Nigeria",
+  "event": "Inflation (2019 average)",
+  "actual": "11.4%",
+  "previous": "12.1%"
+ },
+ {
+  "date": "2019-12",
+  "country": "South Africa",
+  "event": "Inflation (2019 average)",
+  "actual": "4.1%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2020-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2019)",
+  "actual": "11.98%",
+  "previous": "11.85%"
+ },
+ {
+  "date": "2020-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2019)",
+  "actual": "7.8%",
+  "previous": "8.0%"
+ },
+ {
+  "date": "2020-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2019)",
+  "actual": "7.2%",
+  "previous": "7.1%"
+ },
+ {
+  "date": "2020-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2019)",
+  "actual": "4.0%",
+  "previous": "3.6%"
+ },
+ {
+  "date": "2020-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2020)",
+  "actual": "12.13%",
+  "previous": "11.98%"
+ },
+ {
+  "date": "2020-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2020)",
+  "actual": "7.7%",
+  "previous": "7.8%"
+ },
+ {
+  "date": "2020-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2020)",
+  "actual": "7.4%",
+  "previous": "7.2%"
+ },
+ {
+  "date": "2020-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2020)",
+  "actual": "4.4%",
+  "previous": "4.0%"
+ },
+ {
+  "date": "2020-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2020)",
+  "actual": "12.20%",
+  "previous": "12.13%"
+ },
+ {
+  "date": "2020-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2020)",
+  "actual": "7.7%",
+  "previous": "7.7%"
+ },
+ {
+  "date": "2020-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2020)",
+  "actual": "7.2%",
+  "previous": "7.4%"
+ },
+ {
+  "date": "2020-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2020)",
+  "actual": "4.5%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2020-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2020)",
+  "actual": "12.26%",
+  "previous": "12.20%"
+ },
+ {
+  "date": "2020-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2020)",
+  "actual": "7.7%",
+  "previous": "7.7%"
+ },
+ {
+  "date": "2020-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2020)",
+  "actual": "5.8%",
+  "previous": "7.2%"
+ },
+ {
+  "date": "2020-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2020)",
+  "actual": "4.2%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2020-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2020)",
+  "actual": "12.34%",
+  "previous": "12.26%"
+ },
+ {
+  "date": "2020-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2020)",
+  "actual": "10.5%",
+  "previous": "7.7%"
+ },
+ {
+  "date": "2020-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2020)",
+  "actual": "6.0%",
+  "previous": "5.8%"
+ },
+ {
+  "date": "2020-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2020)",
+  "actual": "3.0%",
+  "previous": "4.2%"
+ },
+ {
+  "date": "2020-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2020)",
+  "actual": "12.40%",
+  "previous": "12.34%"
+ },
+ {
+  "date": "2020-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2020)",
+  "actual": "11.2%",
+  "previous": "10.5%"
+ },
+ {
+  "date": "2020-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2020)",
+  "actual": "5.3%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2020-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2020)",
+  "actual": "1.9%",
+  "previous": "3.0%"
+ },
+ {
+  "date": "2020-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2020)",
+  "actual": "12.56%",
+  "previous": "12.40%"
+ },
+ {
+  "date": "2020-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2020)",
+  "actual": "11.1%",
+  "previous": "11.2%"
+ },
+ {
+  "date": "2020-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2020)",
+  "actual": "4.6%",
+  "previous": "5.3%"
+ },
+ {
+  "date": "2020-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2020)",
+  "actual": "2.2%",
+  "previous": "1.9%"
+ },
+ {
+  "date": "2020-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2020)",
+  "actual": "12.82%",
+  "previous": "12.56%"
+ },
+ {
+  "date": "2020-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2020)",
+  "actual": "11.3%",
+  "previous": "11.1%"
+ },
+ {
+  "date": "2020-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2020)",
+  "actual": "4.4%",
+  "previous": "4.6%"
+ },
+ {
+  "date": "2020-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2020)",
+  "actual": "3.2%",
+  "previous": "2.2%"
+ },
+ {
+  "date": "2020-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2020)",
+  "actual": "13.22%",
+  "previous": "12.82%"
+ },
+ {
+  "date": "2020-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2020)",
+  "actual": "10.4%",
+  "previous": "11.3%"
+ },
+ {
+  "date": "2020-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2020)",
+  "actual": "4.4%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2020-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2020)",
+  "actual": "3.1%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2020-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2020)",
+  "actual": "13.71%",
+  "previous": "13.22%"
+ },
+ {
+  "date": "2020-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2020)",
+  "actual": "10.3%",
+  "previous": "10.4%"
+ },
+ {
+  "date": "2020-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2020)",
+  "actual": "4.2%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2020-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2020)",
+  "actual": "2.9%",
+  "previous": "3.1%"
+ },
+ {
+  "date": "2020-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2020)",
+  "actual": "14.23%",
+  "previous": "13.71%"
+ },
+ {
+  "date": "2020-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2020)",
+  "actual": "10.1%",
+  "previous": "10.3%"
+ },
+ {
+  "date": "2020-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2020)",
+  "actual": "4.8%",
+  "previous": "4.2%"
+ },
+ {
+  "date": "2020-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2020)",
+  "actual": "3.3%",
+  "previous": "2.9%"
+ },
+ {
+  "date": "2020-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2020)",
+  "actual": "14.89%",
+  "previous": "14.23%"
+ },
+ {
+  "date": "2020-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2020)",
+  "actual": "9.8%",
+  "previous": "10.1%"
+ },
+ {
+  "date": "2020-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2020)",
+  "actual": "5.3%",
+  "previous": "4.8%"
+ },
+ {
+  "date": "2020-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2020)",
+  "actual": "3.2%",
+  "previous": "3.3%"
+ },
+ {
+  "date": "2020-12",
+  "country": "Ghana",
+  "event": "Inflation (2020 average)",
+  "actual": "9.9%",
+  "previous": "7.1%"
+ },
+ {
+  "date": "2020-12",
+  "country": "Kenya",
+  "event": "Inflation (2020 average)",
+  "actual": "5.4%",
+  "previous": "5.2%"
+ },
+ {
+  "date": "2020-12",
+  "country": "Nigeria",
+  "event": "Inflation (2020 average)",
+  "actual": "13.2%",
+  "previous": "11.4%"
+ },
+ {
+  "date": "2020-12",
+  "country": "South Africa",
+  "event": "Inflation (2020 average)",
+  "actual": "3.2%",
+  "previous": "4.1%"
+ },
+ {
+  "date": "2021-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2020)",
+  "actual": "15.75%",
+  "previous": "14.89%"
+ },
+ {
+  "date": "2021-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2020)",
+  "actual": "10.5%",
+  "previous": "9.8%"
+ },
+ {
+  "date": "2021-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2020)",
+  "actual": "5.6%",
+  "previous": "5.3%"
+ },
+ {
+  "date": "2021-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2020)",
+  "actual": "3.0%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2021-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2021)",
+  "actual": "16.47%",
+  "previous": "15.75%"
+ },
+ {
+  "date": "2021-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2021)",
+  "actual": "9.9%",
+  "previous": "10.5%"
+ },
+ {
+  "date": "2021-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2021)",
+  "actual": "5.7%",
+  "previous": "5.6%"
+ },
+ {
+  "date": "2021-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2021)",
+  "actual": "3.2%",
+  "previous": "3.0%"
+ },
+ {
+  "date": "2021-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2021)",
+  "actual": "17.33%",
+  "previous": "16.47%"
+ },
+ {
+  "date": "2021-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2021)",
+  "actual": "10.3%",
+  "previous": "9.9%"
+ },
+ {
+  "date": "2021-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2021)",
+  "actual": "5.8%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2021-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2021)",
+  "actual": "3.0%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2021-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2021)",
+  "actual": "18.17%",
+  "previous": "17.33%"
+ },
+ {
+  "date": "2021-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2021)",
+  "actual": "10.3%",
+  "previous": "10.3%"
+ },
+ {
+  "date": "2021-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2021)",
+  "actual": "5.9%",
+  "previous": "5.8%"
+ },
+ {
+  "date": "2021-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2021)",
+  "actual": "3.1%",
+  "previous": "3.0%"
+ },
+ {
+  "date": "2021-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2021)",
+  "actual": "18.12%",
+  "previous": "18.17%"
+ },
+ {
+  "date": "2021-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2021)",
+  "actual": "8.5%",
+  "previous": "10.3%"
+ },
+ {
+  "date": "2021-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2021)",
+  "actual": "5.8%",
+  "previous": "5.9%"
+ },
+ {
+  "date": "2021-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2021)",
+  "actual": "4.5%",
+  "previous": "3.1%"
+ },
+ {
+  "date": "2021-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2021)",
+  "actual": "17.93%",
+  "previous": "18.12%"
+ },
+ {
+  "date": "2021-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2021)",
+  "actual": "7.5%",
+  "previous": "8.5%"
+ },
+ {
+  "date": "2021-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2021)",
+  "actual": "5.9%",
+  "previous": "5.8%"
+ },
+ {
+  "date": "2021-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2021)",
+  "actual": "5.3%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2021-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2021)",
+  "actual": "17.75%",
+  "previous": "17.93%"
+ },
+ {
+  "date": "2021-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2021)",
+  "actual": "7.8%",
+  "previous": "7.5%"
+ },
+ {
+  "date": "2021-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2021)",
+  "actual": "6.3%",
+  "previous": "5.9%"
+ },
+ {
+  "date": "2021-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2021)",
+  "actual": "5.0%",
+  "previous": "5.3%"
+ },
+ {
+  "date": "2021-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2021)",
+  "actual": "17.38%",
+  "previous": "17.75%"
+ },
+ {
+  "date": "2021-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2021)",
+  "actual": "9.0%",
+  "previous": "7.8%"
+ },
+ {
+  "date": "2021-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2021)",
+  "actual": "6.5%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2021-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2021)",
+  "actual": "4.7%",
+  "previous": "5.0%"
+ },
+ {
+  "date": "2021-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2021)",
+  "actual": "17.01%",
+  "previous": "17.38%"
+ },
+ {
+  "date": "2021-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2021)",
+  "actual": "9.7%",
+  "previous": "9.0%"
+ },
+ {
+  "date": "2021-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2021)",
+  "actual": "6.6%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2021-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2021)",
+  "actual": "5.0%",
+  "previous": "4.7%"
+ },
+ {
+  "date": "2021-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2021)",
+  "actual": "16.63%",
+  "previous": "17.01%"
+ },
+ {
+  "date": "2021-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2021)",
+  "actual": "10.6%",
+  "previous": "9.7%"
+ },
+ {
+  "date": "2021-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2021)",
+  "actual": "6.9%",
+  "previous": "6.6%"
+ },
+ {
+  "date": "2021-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2021)",
+  "actual": "5.1%",
+  "previous": "5.0%"
+ },
+ {
+  "date": "2021-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2021)",
+  "actual": "15.99%",
+  "previous": "16.63%"
+ },
+ {
+  "date": "2021-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2021)",
+  "actual": "11.0%",
+  "previous": "10.6%"
+ },
+ {
+  "date": "2021-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2021)",
+  "actual": "6.4%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2021-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2021)",
+  "actual": "5.1%",
+  "previous": "5.1%"
+ },
+ {
+  "date": "2021-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2021)",
+  "actual": "15.40%",
+  "previous": "15.99%"
+ },
+ {
+  "date": "2021-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2021)",
+  "actual": "12.3%",
+  "previous": "11.0%"
+ },
+ {
+  "date": "2021-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2021)",
+  "actual": "5.8%",
+  "previous": "6.4%"
+ },
+ {
+  "date": "2021-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2021)",
+  "actual": "5.4%",
+  "previous": "5.1%"
+ },
+ {
+  "date": "2021-12",
+  "country": "Ghana",
+  "event": "Inflation (2021 average)",
+  "actual": "10.0%",
+  "previous": "9.9%"
+ },
+ {
+  "date": "2021-12",
+  "country": "Kenya",
+  "event": "Inflation (2021 average)",
+  "actual": "6.1%",
+  "previous": "5.4%"
+ },
+ {
+  "date": "2021-12",
+  "country": "Nigeria",
+  "event": "Inflation (2021 average)",
+  "actual": "17.0%",
+  "previous": "13.2%"
+ },
+ {
+  "date": "2021-12",
+  "country": "South Africa",
+  "event": "Inflation (2021 average)",
+  "actual": "4.6%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2022-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2021)",
+  "actual": "15.63%",
+  "previous": "15.40%"
+ },
+ {
+  "date": "2022-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2021)",
+  "actual": "12.6%",
+  "previous": "12.3%"
+ },
+ {
+  "date": "2022-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2021)",
+  "actual": "5.7%",
+  "previous": "5.8%"
+ },
+ {
+  "date": "2022-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2021)",
+  "actual": "5.9%",
+  "previous": "5.4%"
+ },
+ {
+  "date": "2022-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2022)",
+  "actual": "15.60%",
+  "previous": "15.63%"
+ },
+ {
+  "date": "2022-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2022)",
+  "actual": "13.9%",
+  "previous": "12.6%"
+ },
+ {
+  "date": "2022-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2022)",
+  "actual": "5.4%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2022-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2022)",
+  "actual": "5.8%",
+  "previous": "5.9%"
+ },
+ {
+  "date": "2022-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2022)",
+  "actual": "15.70%",
+  "previous": "15.60%"
+ },
+ {
+  "date": "2022-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2022)",
+  "actual": "15.7%",
+  "previous": "13.9%"
+ },
+ {
+  "date": "2022-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2022)",
+  "actual": "5.1%",
+  "previous": "5.4%"
+ },
+ {
+  "date": "2022-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2022)",
+  "actual": "5.6%",
+  "previous": "5.8%"
+ },
+ {
+  "date": "2022-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2022)",
+  "actual": "15.92%",
+  "previous": "15.70%"
+ },
+ {
+  "date": "2022-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2022)",
+  "actual": "19.4%",
+  "previous": "15.7%"
+ },
+ {
+  "date": "2022-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2022)",
+  "actual": "5.6%",
+  "previous": "5.1%"
+ },
+ {
+  "date": "2022-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2022)",
+  "actual": "6.1%",
+  "previous": "5.6%"
+ },
+ {
+  "date": "2022-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2022)",
+  "actual": "16.82%",
+  "previous": "15.92%"
+ },
+ {
+  "date": "2022-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2022)",
+  "actual": "23.6%",
+  "previous": "19.4%"
+ },
+ {
+  "date": "2022-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2022)",
+  "actual": "6.5%",
+  "previous": "5.6%"
+ },
+ {
+  "date": "2022-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2022)",
+  "actual": "6.0%",
+  "previous": "6.1%"
+ },
+ {
+  "date": "2022-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2022)",
+  "actual": "17.71%",
+  "previous": "16.82%"
+ },
+ {
+  "date": "2022-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2022)",
+  "actual": "27.6%",
+  "previous": "23.6%"
+ },
+ {
+  "date": "2022-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2022)",
+  "actual": "7.1%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2022-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2022)",
+  "actual": "6.6%",
+  "previous": "6.0%"
+ },
+ {
+  "date": "2022-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2022)",
+  "actual": "18.60%",
+  "previous": "17.71%"
+ },
+ {
+  "date": "2022-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2022)",
+  "actual": "29.8%",
+  "previous": "27.6%"
+ },
+ {
+  "date": "2022-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2022)",
+  "actual": "7.9%",
+  "previous": "7.1%"
+ },
+ {
+  "date": "2022-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2022)",
+  "actual": "7.4%",
+  "previous": "6.6%"
+ },
+ {
+  "date": "2022-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2022)",
+  "actual": "19.64%",
+  "previous": "18.60%"
+ },
+ {
+  "date": "2022-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2022)",
+  "actual": "31.8%",
+  "previous": "29.8%"
+ },
+ {
+  "date": "2022-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2022)",
+  "actual": "8.3%",
+  "previous": "7.9%"
+ },
+ {
+  "date": "2022-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2022)",
+  "actual": "8.1%",
+  "previous": "7.4%"
+ },
+ {
+  "date": "2022-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2022)",
+  "actual": "20.52%",
+  "previous": "19.64%"
+ },
+ {
+  "date": "2022-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2022)",
+  "actual": "33.9%",
+  "previous": "31.8%"
+ },
+ {
+  "date": "2022-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2022)",
+  "actual": "8.5%",
+  "previous": "8.3%"
+ },
+ {
+  "date": "2022-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2022)",
+  "actual": "7.9%",
+  "previous": "8.1%"
+ },
+ {
+  "date": "2022-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2022)",
+  "actual": "20.77%",
+  "previous": "20.52%"
+ },
+ {
+  "date": "2022-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2022)",
+  "actual": "35.7%",
+  "previous": "33.9%"
+ },
+ {
+  "date": "2022-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2022)",
+  "actual": "9.2%",
+  "previous": "8.5%"
+ },
+ {
+  "date": "2022-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2022)",
+  "actual": "7.8%",
+  "previous": "7.9%"
+ },
+ {
+  "date": "2022-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2022)",
+  "actual": "21.09%",
+  "previous": "20.77%"
+ },
+ {
+  "date": "2022-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2022)",
+  "actual": "38.5%",
+  "previous": "35.7%"
+ },
+ {
+  "date": "2022-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2022)",
+  "actual": "9.6%",
+  "previous": "9.2%"
+ },
+ {
+  "date": "2022-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2022)",
+  "actual": "7.8%",
+  "previous": "7.8%"
+ },
+ {
+  "date": "2022-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2022)",
+  "actual": "21.47%",
+  "previous": "21.09%"
+ },
+ {
+  "date": "2022-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2022)",
+  "actual": "48.3%",
+  "previous": "38.5%"
+ },
+ {
+  "date": "2022-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2022)",
+  "actual": "9.5%",
+  "previous": "9.6%"
+ },
+ {
+  "date": "2022-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2022)",
+  "actual": "7.7%",
+  "previous": "7.8%"
+ },
+ {
+  "date": "2022-12",
+  "country": "Ghana",
+  "event": "Inflation (2022 average)",
+  "actual": "31.3%",
+  "previous": "10.0%"
+ },
+ {
+  "date": "2022-12",
+  "country": "Kenya",
+  "event": "Inflation (2022 average)",
+  "actual": "7.7%",
+  "previous": "6.1%"
+ },
+ {
+  "date": "2022-12",
+  "country": "Nigeria",
+  "event": "Inflation (2022 average)",
+  "actual": "18.8%",
+  "previous": "17.0%"
+ },
+ {
+  "date": "2022-12",
+  "country": "South Africa",
+  "event": "Inflation (2022 average)",
+  "actual": "7.0%",
+  "previous": "4.6%"
+ },
+ {
+  "date": "2023-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2022)",
+  "actual": "21.34%",
+  "previous": "21.47%"
+ },
+ {
+  "date": "2023-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2022)",
+  "actual": "52.1%",
+  "previous": "48.3%"
+ },
+ {
+  "date": "2023-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2022)",
+  "actual": "9.1%",
+  "previous": "9.5%"
+ },
+ {
+  "date": "2023-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2022)",
+  "actual": "7.6%",
+  "previous": "7.7%"
+ },
+ {
+  "date": "2023-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2023)",
+  "actual": "21.82%",
+  "previous": "21.34%"
+ },
+ {
+  "date": "2023-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2023)",
+  "actual": "51.6%",
+  "previous": "52.1%"
+ },
+ {
+  "date": "2023-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2023)",
+  "actual": "9.0%",
+  "previous": "9.1%"
+ },
+ {
+  "date": "2023-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2023)",
+  "actual": "7.2%",
+  "previous": "7.6%"
+ },
+ {
+  "date": "2023-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2023)",
+  "actual": "21.91%",
+  "previous": "21.82%"
+ },
+ {
+  "date": "2023-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2023)",
+  "actual": "50.8%",
+  "previous": "51.6%"
+ },
+ {
+  "date": "2023-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2023)",
+  "actual": "9.2%",
+  "previous": "9.0%"
+ },
+ {
+  "date": "2023-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2023)",
+  "actual": "7.4%",
+  "previous": "7.2%"
+ },
+ {
+  "date": "2023-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2023)",
+  "actual": "22.04%",
+  "previous": "21.91%"
+ },
+ {
+  "date": "2023-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2023)",
+  "actual": "43.2%",
+  "previous": "50.8%"
+ },
+ {
+  "date": "2023-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2023)",
+  "actual": "9.2%",
+  "previous": "9.2%"
+ },
+ {
+  "date": "2023-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2023)",
+  "actual": "7.3%",
+  "previous": "7.4%"
+ },
+ {
+  "date": "2023-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2023)",
+  "actual": "22.22%",
+  "previous": "22.04%"
+ },
+ {
+  "date": "2023-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2023)",
+  "actual": "39.3%",
+  "previous": "43.2%"
+ },
+ {
+  "date": "2023-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2023)",
+  "actual": "7.9%",
+  "previous": "9.2%"
+ },
+ {
+  "date": "2023-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2023)",
+  "actual": "7.0%",
+  "previous": "7.3%"
+ },
+ {
+  "date": "2023-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2023)",
+  "actual": "22.41%",
+  "previous": "22.22%"
+ },
+ {
+  "date": "2023-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2023)",
+  "actual": "40.4%",
+  "previous": "39.3%"
+ },
+ {
+  "date": "2023-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2023)",
+  "actual": "8.0%",
+  "previous": "7.9%"
+ },
+ {
+  "date": "2023-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2023)",
+  "actual": "6.5%",
+  "previous": "7.0%"
+ },
+ {
+  "date": "2023-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2023)",
+  "actual": "22.79%",
+  "previous": "22.41%"
+ },
+ {
+  "date": "2023-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2023)",
+  "actual": "40.6%",
+  "previous": "40.4%"
+ },
+ {
+  "date": "2023-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2023)",
+  "actual": "7.9%",
+  "previous": "8.0%"
+ },
+ {
+  "date": "2023-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2023)",
+  "actual": "5.7%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2023-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2023)",
+  "actual": "24.08%",
+  "previous": "22.79%"
+ },
+ {
+  "date": "2023-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2023)",
+  "actual": "41.2%",
+  "previous": "40.6%"
+ },
+ {
+  "date": "2023-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2023)",
+  "actual": "7.3%",
+  "previous": "7.9%"
+ },
+ {
+  "date": "2023-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2023)",
+  "actual": "4.7%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2023-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2023)",
+  "actual": "25.80%",
+  "previous": "24.08%"
+ },
+ {
+  "date": "2023-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2023)",
+  "actual": "38.3%",
+  "previous": "41.2%"
+ },
+ {
+  "date": "2023-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2023)",
+  "actual": "6.7%",
+  "previous": "7.3%"
+ },
+ {
+  "date": "2023-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2023)",
+  "actual": "4.8%",
+  "previous": "4.7%"
+ },
+ {
+  "date": "2023-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2023)",
+  "actual": "26.72%",
+  "previous": "25.80%"
+ },
+ {
+  "date": "2023-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2023)",
+  "actual": "38.1%",
+  "previous": "38.3%"
+ },
+ {
+  "date": "2023-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2023)",
+  "actual": "6.8%",
+  "previous": "6.7%"
+ },
+ {
+  "date": "2023-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2023)",
+  "actual": "5.5%",
+  "previous": "4.8%"
+ },
+ {
+  "date": "2023-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2023)",
+  "actual": "27.33%",
+  "previous": "26.72%"
+ },
+ {
+  "date": "2023-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2023)",
+  "actual": "35.2%",
+  "previous": "38.1%"
+ },
+ {
+  "date": "2023-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2023)",
+  "actual": "6.9%",
+  "previous": "6.8%"
+ },
+ {
+  "date": "2023-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2023)",
+  "actual": "6.1%",
+  "previous": "5.5%"
+ },
+ {
+  "date": "2023-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2023)",
+  "actual": "28.20%",
+  "previous": "27.33%"
+ },
+ {
+  "date": "2023-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2023)",
+  "actual": "26.4%",
+  "previous": "35.2%"
+ },
+ {
+  "date": "2023-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2023)",
+  "actual": "6.8%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2023-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2023)",
+  "actual": "5.7%",
+  "previous": "6.1%"
+ },
+ {
+  "date": "2023-12",
+  "country": "Ghana",
+  "event": "Inflation (2023 average)",
+  "actual": "38.1%",
+  "previous": "31.3%"
+ },
+ {
+  "date": "2023-12",
+  "country": "Kenya",
+  "event": "Inflation (2023 average)",
+  "actual": "7.7%",
+  "previous": "7.7%"
+ },
+ {
+  "date": "2023-12",
+  "country": "Nigeria",
+  "event": "Inflation (2023 average)",
+  "actual": "24.7%",
+  "previous": "18.8%"
+ },
+ {
+  "date": "2023-12",
+  "country": "South Africa",
+  "event": "Inflation (2023 average)",
+  "actual": "6.1%",
+  "previous": "7.0%"
+ },
+ {
+  "date": "2024-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2023)",
+  "actual": "28.92%",
+  "previous": "28.20%"
+ },
+ {
+  "date": "2024-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2023)",
+  "actual": "23.2%",
+  "previous": "26.4%"
+ },
+ {
+  "date": "2024-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2023)",
+  "actual": "6.6%",
+  "previous": "6.8%"
+ },
+ {
+  "date": "2024-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2023)",
+  "actual": "5.2%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2024-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2024)",
+  "actual": "29.90%",
+  "previous": "28.92%"
+ },
+ {
+  "date": "2024-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2024)",
+  "actual": "23.5%",
+  "previous": "23.2%"
+ },
+ {
+  "date": "2024-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2024)",
+  "actual": "6.9%",
+  "previous": "6.6%"
+ },
+ {
+  "date": "2024-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2024)",
+  "actual": "5.4%",
+  "previous": "5.2%"
+ },
+ {
+  "date": "2024-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2024)",
+  "actual": "31.70%",
+  "previous": "29.90%"
+ },
+ {
+  "date": "2024-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2024)",
+  "actual": "23.2%",
+  "previous": "23.5%"
+ },
+ {
+  "date": "2024-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2024)",
+  "actual": "6.3%",
+  "previous": "6.9%"
+ },
+ {
+  "date": "2024-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2024)",
+  "actual": "5.5%",
+  "previous": "5.4%"
+ },
+ {
+  "date": "2024-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2024)",
+  "actual": "33.20%",
+  "previous": "31.70%"
+ },
+ {
+  "date": "2024-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2024)",
+  "actual": "25.8%",
+  "previous": "23.2%"
+ },
+ {
+  "date": "2024-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2024)",
+  "actual": "5.7%",
+  "previous": "6.3%"
+ },
+ {
+  "date": "2024-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2024)",
+  "actual": "5.3%",
+  "previous": "5.5%"
+ },
+ {
+  "date": "2024-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2024)",
+  "actual": "33.69%",
+  "previous": "33.20%"
+ },
+ {
+  "date": "2024-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2024)",
+  "actual": "25.1%",
+  "previous": "25.8%"
+ },
+ {
+  "date": "2024-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2024)",
+  "actual": "5.0%",
+  "previous": "5.7%"
+ },
+ {
+  "date": "2024-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2024)",
+  "actual": "5.1%",
+  "previous": "5.3%"
+ },
+ {
+  "date": "2024-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2024)",
+  "actual": "33.95%",
+  "previous": "33.69%"
+ },
+ {
+  "date": "2024-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2024)",
+  "actual": "23.1%",
+  "previous": "25.1%"
+ },
+ {
+  "date": "2024-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2024)",
+  "actual": "5.0%",
+  "previous": "5.0%"
+ },
+ {
+  "date": "2024-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2024)",
+  "actual": "5.1%",
+  "previous": "5.1%"
+ },
+ {
+  "date": "2024-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2024)",
+  "actual": "34.19%",
+  "previous": "33.95%"
+ },
+ {
+  "date": "2024-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2024)",
+  "actual": "22.8%",
+  "previous": "23.1%"
+ },
+ {
+  "date": "2024-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2024)",
+  "actual": "4.6%",
+  "previous": "5.0%"
+ },
+ {
+  "date": "2024-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2024)",
+  "actual": "5.0%",
+  "previous": "5.1%"
+ },
+ {
+  "date": "2024-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2024)",
+  "actual": "33.40%",
+  "previous": "34.19%"
+ },
+ {
+  "date": "2024-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2024)",
+  "actual": "20.9%",
+  "previous": "22.8%"
+ },
+ {
+  "date": "2024-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2024)",
+  "actual": "4.3%",
+  "previous": "4.6%"
+ },
+ {
+  "date": "2024-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2024)",
+  "actual": "4.6%",
+  "previous": "5.0%"
+ },
+ {
+  "date": "2024-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2024)",
+  "actual": "32.15%",
+  "previous": "33.40%"
+ },
+ {
+  "date": "2024-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2024)",
+  "actual": "20.4%",
+  "previous": "20.9%"
+ },
+ {
+  "date": "2024-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2024)",
+  "actual": "4.4%",
+  "previous": "4.3%"
+ },
+ {
+  "date": "2024-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2024)",
+  "actual": "4.4%",
+  "previous": "4.6%"
+ },
+ {
+  "date": "2024-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2024)",
+  "actual": "32.70%",
+  "previous": "32.15%"
+ },
+ {
+  "date": "2024-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2024)",
+  "actual": "21.5%",
+  "previous": "20.4%"
+ },
+ {
+  "date": "2024-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2024)",
+  "actual": "3.6%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2024-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2024)",
+  "actual": "3.7%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2024-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2024)",
+  "actual": "33.88%",
+  "previous": "32.70%"
+ },
+ {
+  "date": "2024-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2024)",
+  "actual": "21.8%",
+  "previous": "21.5%"
+ },
+ {
+  "date": "2024-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2024)",
+  "actual": "2.7%",
+  "previous": "3.6%"
+ },
+ {
+  "date": "2024-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2024)",
+  "actual": "2.8%",
+  "previous": "3.7%"
+ },
+ {
+  "date": "2024-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2024)",
+  "actual": "34.60%",
+  "previous": "33.88%"
+ },
+ {
+  "date": "2024-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2024)",
+  "actual": "23.1%",
+  "previous": "21.8%"
+ },
+ {
+  "date": "2024-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2024)",
+  "actual": "2.8%",
+  "previous": "2.7%"
+ },
+ {
+  "date": "2024-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2024)",
+  "actual": "2.8%",
+  "previous": "2.8%"
+ },
+ {
+  "date": "2024-12",
+  "country": "Ghana",
+  "event": "Inflation (2024 average)",
+  "actual": "22.8%",
+  "previous": "38.1%"
+ },
+ {
+  "date": "2024-12",
+  "country": "Kenya",
+  "event": "Inflation (2024 average)",
+  "actual": "4.5%",
+  "previous": "7.7%"
+ },
+ {
+  "date": "2024-12",
+  "country": "Nigeria",
+  "event": "Inflation (2024 average)",
+  "actual": "33.2%",
+  "previous": "24.7%"
+ },
+ {
+  "date": "2024-12",
+  "country": "South Africa",
+  "event": "Inflation (2024 average)",
+  "actual": "4.4%",
+  "previous": "6.1%"
+ },
+ {
+  "date": "2025-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2024)",
+  "actual": "34.80%",
+  "previous": "34.60%"
+ },
+ {
+  "date": "2025-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2024)",
+  "actual": "23.8%",
+  "previous": "23.1%"
+ },
+ {
+  "date": "2025-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2024)",
+  "actual": "3.0%",
+  "previous": "2.8%"
+ },
+ {
+  "date": "2025-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2024)",
+  "actual": "2.9%",
+  "previous": "2.8%"
+ },
+ {
+  "date": "2025-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2025)",
+  "actual": "27.61%",
+  "previous": "34.80%"
+ },
+ {
+  "date": "2025-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2025)",
+  "actual": "23.5%",
+  "previous": "23.8%"
+ },
+ {
+  "date": "2025-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2025)",
+  "actual": "3.3%",
+  "previous": "3.0%"
+ },
+ {
+  "date": "2025-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2025)",
+  "actual": "3.1%",
+  "previous": "2.9%"
+ },
+ {
+  "date": "2025-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2025)",
+  "actual": "26.27%",
+  "previous": "27.61%"
+ },
+ {
+  "date": "2025-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2025)",
+  "actual": "23.1%",
+  "previous": "23.5%"
+ },
+ {
+  "date": "2025-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2025)",
+  "actual": "3.5%",
+  "previous": "3.3%"
+ },
+ {
+  "date": "2025-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2025)",
+  "actual": "3.2%",
+  "previous": "3.1%"
+ },
+ {
+  "date": "2025-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2025)",
+  "actual": "27.35%",
+  "previous": "26.27%"
+ },
+ {
+  "date": "2025-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2025)",
+  "actual": "22.4%",
+  "previous": "23.1%"
+ },
+ {
+  "date": "2025-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2025)",
+  "actual": "3.6%",
+  "previous": "3.5%"
+ },
+ {
+  "date": "2025-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2025)",
+  "actual": "2.7%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2025-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2025)",
+  "actual": "26.82%",
+  "previous": "27.35%"
+ },
+ {
+  "date": "2025-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2025)",
+  "actual": "21.2%",
+  "previous": "22.4%"
+ },
+ {
+  "date": "2025-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2025)",
+  "actual": "4.1%",
+  "previous": "3.6%"
+ },
+ {
+  "date": "2025-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2025)",
+  "actual": "2.8%",
+  "previous": "2.7%"
+ },
+ {
+  "date": "2025-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2025)",
+  "actual": "26.06%",
+  "previous": "26.82%"
+ },
+ {
+  "date": "2025-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2025)",
+  "actual": "18.4%",
+  "previous": "21.2%"
+ },
+ {
+  "date": "2025-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2025)",
+  "actual": "3.8%",
+  "previous": "4.1%"
+ },
+ {
+  "date": "2025-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2025)",
+  "actual": "2.8%",
+  "previous": "2.8%"
+ },
+ {
+  "date": "2025-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2025)",
+  "actual": "26.06%",
+  "previous": "26.06%"
+ },
+ {
+  "date": "2025-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2025)",
+  "actual": "13.6%",
+  "previous": "18.4%"
+ },
+ {
+  "date": "2025-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2025)",
+  "actual": "3.8%",
+  "previous": "3.8%"
+ },
+ {
+  "date": "2025-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2025)",
+  "actual": "3.0%",
+  "previous": "2.8%"
+ },
+ {
+  "date": "2025-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2025)",
+  "actual": "24.94%",
+  "previous": "26.06%"
+ },
+ {
+  "date": "2025-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2025)",
+  "actual": "12.2%",
+  "previous": "13.6%"
+ },
+ {
+  "date": "2025-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2025)",
+  "actual": "4.1%",
+  "previous": "3.8%"
+ },
+ {
+  "date": "2025-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2025)",
+  "actual": "3.5%",
+  "previous": "3.0%"
+ },
+ {
+  "date": "2025-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2025)",
+  "actual": "23.14%",
+  "previous": "24.94%"
+ },
+ {
+  "date": "2025-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2025)",
+  "actual": "11.5%",
+  "previous": "12.2%"
+ },
+ {
+  "date": "2025-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2025)",
+  "actual": "4.5%",
+  "previous": "4.1%"
+ },
+ {
+  "date": "2025-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2025)",
+  "actual": "3.3%",
+  "previous": "3.5%"
+ },
+ {
+  "date": "2025-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2025)",
+  "actual": "20.98%",
+  "previous": "23.14%"
+ },
+ {
+  "date": "2025-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2025)",
+  "actual": "9.4%",
+  "previous": "11.5%"
+ },
+ {
+  "date": "2025-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2025)",
+  "actual": "4.6%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2025-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2025)",
+  "actual": "3.4%",
+  "previous": "3.3%"
+ },
+ {
+  "date": "2025-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2025)",
+  "actual": "18.97%",
+  "previous": "20.98%"
+ },
+ {
+  "date": "2025-11",
+  "country": "Ghana",
+  "event": "Inflation (Oct 2025)",
+  "actual": "8.1%",
+  "previous": "9.4%"
+ },
+ {
+  "date": "2025-11",
+  "country": "Kenya",
+  "event": "Inflation (Oct 2025)",
+  "actual": "4.6%",
+  "previous": "4.6%"
+ },
+ {
+  "date": "2025-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2025)",
+  "actual": "3.5%",
+  "previous": "3.4%"
+ },
+ {
+  "date": "2025-12",
+  "country": "Nigeria",
+  "event": "Inflation (Nov 2025)",
+  "actual": "17.33%",
+  "previous": "18.97%"
+ },
+ {
+  "date": "2025-12",
+  "country": "Ghana",
+  "event": "Inflation (Nov 2025)",
+  "actual": "6.4%",
+  "previous": "8.1%"
+ },
+ {
+  "date": "2025-12",
+  "country": "Kenya",
+  "event": "Inflation (Nov 2025)",
+  "actual": "4.5%",
+  "previous": "4.6%"
+ },
+ {
+  "date": "2025-12",
+  "country": "South Africa",
+  "event": "Inflation (Nov 2025)",
+  "actual": "3.5%",
+  "previous": "3.5%"
+ },
+ {
+  "date": "2025-12",
+  "country": "Ghana",
+  "event": "Inflation (2025 average)",
+  "actual": "14.2%",
+  "previous": "22.8%"
+ },
+ {
+  "date": "2025-12",
+  "country": "Kenya",
+  "event": "Inflation (2025 average)",
+  "actual": "4.1%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2025-12",
+  "country": "Nigeria",
+  "event": "Inflation (2025 average)",
+  "actual": "23.0%",
+  "previous": "33.2%"
+ },
+ {
+  "date": "2025-12",
+  "country": "South Africa",
+  "event": "Inflation (2025 average)",
+  "actual": "3.2%",
+  "previous": "4.4%"
+ },
+ {
   "date": "2026-01",
   "country": "Ghana",
   "event": "Rate decision",
   "actual": "15.5%",
   "previous": "18%"
+ },
+ {
+  "date": "2026-01",
+  "country": "Nigeria",
+  "event": "Inflation (Dec 2025)",
+  "actual": "15.15%",
+  "previous": "17.33%"
+ },
+ {
+  "date": "2026-01",
+  "country": "Ghana",
+  "event": "Inflation (Dec 2025)",
+  "actual": "5.4%",
+  "previous": "6.4%"
+ },
+ {
+  "date": "2026-01",
+  "country": "Kenya",
+  "event": "Inflation (Dec 2025)",
+  "actual": "4.5%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2026-01",
+  "country": "South Africa",
+  "event": "Inflation (Dec 2025)",
+  "actual": "3.6%",
+  "previous": "3.5%"
+ },
+ {
+  "date": "2026-02",
+  "country": "Nigeria",
+  "event": "Inflation (Jan 2026)",
+  "actual": "15.10%",
+  "previous": "15.15%"
+ },
+ {
+  "date": "2026-02",
+  "country": "Ghana",
+  "event": "Inflation (Jan 2026)",
+  "actual": "3.8%",
+  "previous": "5.4%"
+ },
+ {
+  "date": "2026-02",
+  "country": "Kenya",
+  "event": "Inflation (Jan 2026)",
+  "actual": "4.4%",
+  "previous": "4.5%"
+ },
+ {
+  "date": "2026-02",
+  "country": "South Africa",
+  "event": "Inflation (Jan 2026)",
+  "actual": "3.5%",
+  "previous": "3.6%"
  },
  {
   "date": "2026-02-24",
@@ -14,11 +8407,67 @@
   "previous": "27%"
  },
  {
+  "date": "2026-03",
+  "country": "Nigeria",
+  "event": "Inflation (Feb 2026)",
+  "actual": "15.06%",
+  "previous": "15.10%"
+ },
+ {
+  "date": "2026-03",
+  "country": "Ghana",
+  "event": "Inflation (Feb 2026)",
+  "actual": "3.3%",
+  "previous": "3.8%"
+ },
+ {
+  "date": "2026-03",
+  "country": "Kenya",
+  "event": "Inflation (Feb 2026)",
+  "actual": "4.3%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2026-03",
+  "country": "South Africa",
+  "event": "Inflation (Feb 2026)",
+  "actual": "3.0%",
+  "previous": "3.5%"
+ },
+ {
   "date": "2026-03-18",
   "country": "Ghana",
   "event": "Rate decision",
   "actual": "14%",
   "previous": "15.5%"
+ },
+ {
+  "date": "2026-04",
+  "country": "Nigeria",
+  "event": "Inflation (Mar 2026)",
+  "actual": "15.38%",
+  "previous": "15.06%"
+ },
+ {
+  "date": "2026-04",
+  "country": "Ghana",
+  "event": "Inflation (Mar 2026)",
+  "actual": "3.2%",
+  "previous": "3.3%"
+ },
+ {
+  "date": "2026-04",
+  "country": "Kenya",
+  "event": "Inflation (Mar 2026)",
+  "actual": "4.4%",
+  "previous": "4.3%"
+ },
+ {
+  "date": "2026-04",
+  "country": "South Africa",
+  "event": "Inflation (Mar 2026)",
+  "actual": "3.1%",
+  "previous": "3.0%"
  },
  {
   "date": "2026-05",
@@ -28,11 +8477,67 @@
   "previous": "14%"
  },
  {
+  "date": "2026-05",
+  "country": "Nigeria",
+  "event": "Inflation (Apr 2026)",
+  "actual": "15.69%",
+  "previous": "15.38%"
+ },
+ {
+  "date": "2026-05",
+  "country": "Ghana",
+  "event": "Inflation (Apr 2026)",
+  "actual": "3.4%",
+  "previous": "3.2%"
+ },
+ {
+  "date": "2026-05",
+  "country": "Kenya",
+  "event": "Inflation (Apr 2026)",
+  "actual": "5.6%",
+  "previous": "4.4%"
+ },
+ {
+  "date": "2026-05",
+  "country": "South Africa",
+  "event": "Inflation (Apr 2026)",
+  "actual": "4.0%",
+  "previous": "3.1%"
+ },
+ {
   "date": "2026-05-20",
   "country": "Nigeria",
   "event": "Rate decision",
   "actual": "26.5%",
   "previous": "26.5%"
+ },
+ {
+  "date": "2026-06",
+  "country": "Nigeria",
+  "event": "Inflation (May 2026)",
+  "actual": "15.93%",
+  "previous": "15.69%"
+ },
+ {
+  "date": "2026-06",
+  "country": "Ghana",
+  "event": "Inflation (May 2026)",
+  "actual": "3.7%",
+  "previous": "3.4%"
+ },
+ {
+  "date": "2026-06",
+  "country": "Kenya",
+  "event": "Inflation (May 2026)",
+  "actual": "6.7%",
+  "previous": "5.6%"
+ },
+ {
+  "date": "2026-06",
+  "country": "South Africa",
+  "event": "Inflation (May 2026)",
+  "actual": "4.5%",
+  "previous": "4.0%"
  },
  {
   "date": "2026-07",
@@ -42,11 +8547,67 @@
   "previous": "14%"
  },
  {
+  "date": "2026-07",
+  "country": "Nigeria",
+  "event": "Inflation (Jun 2026)",
+  "actual": "15.91%",
+  "previous": "15.93%"
+ },
+ {
+  "date": "2026-07",
+  "country": "Ghana",
+  "event": "Inflation (Jun 2026)",
+  "actual": "5.3%",
+  "previous": "3.7%"
+ },
+ {
+  "date": "2026-07",
+  "country": "Kenya",
+  "event": "Inflation (Jun 2026)",
+  "actual": "6.4%",
+  "previous": "6.7%"
+ },
+ {
+  "date": "2026-07",
+  "country": "South Africa",
+  "event": "Inflation (Jun 2026)",
+  "actual": "5.0%",
+  "previous": "4.5%"
+ },
+ {
   "date": "2026-07-21",
   "country": "Nigeria",
   "event": "Rate decision",
   "actual": "26.5%",
   "previous": "26.5%"
+ },
+ {
+  "date": "2026-08",
+  "country": "Nigeria",
+  "event": "Inflation (Jul 2026)",
+  "actual": "15.43%",
+  "previous": "15.91%"
+ },
+ {
+  "date": "2026-08",
+  "country": "Ghana",
+  "event": "Inflation (Jul 2026)",
+  "actual": "4.6%",
+  "previous": "5.3%"
+ },
+ {
+  "date": "2026-08",
+  "country": "Kenya",
+  "event": "Inflation (Jul 2026)",
+  "actual": "6.5%",
+  "previous": "6.4%"
+ },
+ {
+  "date": "2026-08",
+  "country": "South Africa",
+  "event": "Inflation (Jul 2026)",
+  "actual": "4.3%",
+  "previous": "5.0%"
  },
  {
   "date": "2026-09",
@@ -56,11 +8617,67 @@
   "previous": "26.5%"
  },
  {
+  "date": "2026-09",
+  "country": "Nigeria",
+  "event": "Inflation (Aug 2026)",
+  "actual": "15.39%",
+  "previous": "15.43%"
+ },
+ {
+  "date": "2026-09",
+  "country": "Ghana",
+  "event": "Inflation (Aug 2026)",
+  "actual": "5.0%",
+  "previous": "4.6%"
+ },
+ {
+  "date": "2026-09",
+  "country": "Kenya",
+  "event": "Inflation (Aug 2026)",
+  "actual": "6.6%",
+  "previous": "6.5%"
+ },
+ {
+  "date": "2026-09",
+  "country": "South Africa",
+  "event": "Inflation (Aug 2026)",
+  "actual": "4.4%",
+  "previous": "4.3%"
+ },
+ {
   "date": "2026-09-24",
   "country": "Ghana",
   "event": "Rate decision",
   "actual": "14%",
   "previous": "14%"
+ },
+ {
+  "date": "2026-10",
+  "country": "Nigeria",
+  "event": "Inflation (Sep 2026)",
+  "actual": "14.63%",
+  "previous": "15.39%"
+ },
+ {
+  "date": "2026-10",
+  "country": "Ghana",
+  "event": "Inflation (Sep 2026)",
+  "actual": "5.2%",
+  "previous": "5.0%"
+ },
+ {
+  "date": "2026-10",
+  "country": "Kenya",
+  "event": "Inflation (Sep 2026)",
+  "actual": "6.8%",
+  "previous": "6.6%"
+ },
+ {
+  "date": "2026-10",
+  "country": "South Africa",
+  "event": "Inflation (Sep 2026)",
+  "actual": "4.5%",
+  "previous": "4.4%"
  },
  {
   "date": "2026-11",
@@ -75,6 +8692,20 @@
   "event": "Inflation (Nov 2026)",
   "actual": "7.6%",
   "previous": ""
+ },
+ {
+  "date": "2026-11",
+  "country": "Nigeria",
+  "event": "Inflation (Oct 2026)",
+  "actual": "14.06%",
+  "previous": "14.63%"
+ },
+ {
+  "date": "2026-11",
+  "country": "South Africa",
+  "event": "Inflation (Oct 2026)",
+  "actual": "5.2%",
+  "previous": "4.5%"
  },
  {
   "date": "2026-11-18",
