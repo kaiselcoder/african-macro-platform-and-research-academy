@@ -7,9 +7,13 @@ header{position:sticky;top:0;background:#eef1f6;padding:.5rem 0}
 div{display:grid;grid-template-columns:5.5rem 1fr 4rem 4rem;gap:.5rem;padding:.7rem 0;border-bottom:1px solid #c5ccda}
 .next{border-top:3px solid #1d5fb8}
 #cd{color:#b3261e;font-weight:700;font-size:1.3rem;margin:.3rem 0}
+dialog{width:min(36rem,92vw);border:1px solid #c5ccda;border-radius:8px;color:#12213f}
+#list div{cursor:pointer}
 </style></head><body>
 <header><h1>Africa calendar</h1>
 <p id="cd" role="timer" hidden></p>
+<p><label>From <input type="date" id="from"></label> <label>To <input type="date" id="to"></label></p>
+<select id="k" aria-label="Event type"><option value="">All events</option><option value="Rate">Rate decisions</option><option value="Inflation">Inflation</option></select>
 <select id="f" aria-label="Country"><option value="">All countries</option><option>Ghana</option><option>Nigeria</option><option>Kenya</option><option>South Africa</option></select>
 <div><b>Date</b><b>Event</b><b>Actual</b><b>Prev.</b></div></header>
 <main id="list"></main>
@@ -17,15 +21,16 @@ div{display:grid;grid-template-columns:5.5rem 1fr 4rem 4rem;gap:.5rem;padding:.7
 const today=new Date().toISOString().slice(0,10);
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(all=>{
 const draw=()=>{
-const rows=(data.length?data:all).filter(e=>!f.value||e.country===f.value);
+const rows=(data.length?data:all).filter(e=>(!f.value||e.country===f.value)&&e.event.startsWith(k.value)
+&&(!from.value||e.date>=from.value.slice(0,e.date.length))&&(!to.value||e.date<=to.value.slice(0,e.date.length)));
 const next=rows.findIndex(e=>e.date>=today);
 list.innerHTML=rows.map((e,i)=>{
 const full=e.date.length===10;
 const d=new Date((full?e.date:e.date+"-01")+"T12:00:00").toLocaleDateString("en-GB",full?{day:"numeric",month:"short",year:"2-digit"}:{month:"short",year:"2-digit"});
 return `<div class="${i===next?"next":""}"><span>${d}<br><small>${typeof timeOf==="function"?timeOf(e):""}</small></span><span><b>${e.country}</b><br>${e.event}</span><span>${e.actual}</span><span>${e.previous}</span></div>`}).join("");
 const n=list.querySelector(".next");
-if(n)scrollTo(0,n.offsetTop-document.querySelector("header").offsetHeight)};
-f.onchange=draw;draw()});
+if(from.value||to.value)scrollTo(0,0);else if(n)scrollTo(0,n.offsetTop-document.querySelector("header").offsetHeight)};
+f.onchange=k.onchange=from.onchange=to.onchange=draw;draw()});
 </script><script>
 // Announcement times in GMT. Add a line only when the time is confirmed.
 const TIMES={"South Africa|Rate decision":"13:00","South Africa|Inflation":"08:00","Ghana|Inflation":"~10:00"};
@@ -35,7 +40,11 @@ const timeOf=e=>e.time||TIMES[e.country+"|"+kind(e)]||"TBC";
 const SCHEDULE=[["2027-01-20","South Africa","Dec 2026"],["2027-02-17","South Africa","Jan 2027"],["2027-03-24","South Africa","Feb 2027"],
 ["2027-01-29","Kenya","Jan 2027"],["2027-02-26","Kenya","Feb 2027"],["2027-03-31","Kenya","Mar 2027"],["2027-04-30","Kenya","Apr 2027"],["2027-05-31","Kenya","May 2027"],["2027-06-30","Kenya","Jun 2027"]]
 .map(([date,country,m])=>({date,country,event:`Inflation (${m})`,actual:"",previous:""}));
-const merge=j=>[...j,...SCHEDULE.filter(x=>!j.some(e=>e.country===x.country&&e.event===x.event))].sort((a,b)=>a.date.localeCompare(b.date));
+// Rate decisions, 2025 and 2026: [date, rate after, rate before]
+const PAST={"Kenya":[["2025-02-05","10.75","11.25"],["2025-04-08","10.00","10.75"],["2025-06-10","9.75","10.00"],["2025-08-12","9.50","9.75"],["2025-10-07","9.25","9.50"],["2025-12-09","9.00","9.25"],["2026-02-10","8.75","9.00"],["2026-04-08","8.75","8.75"],["2026-06-09","8.75","8.75"],["2026-08-11","8.75","8.75"],["2026-10-07","8.75","8.75"]],
+"South Africa":[["2025-01-30","7.50","7.75"],["2025-03-20","7.50","7.50"],["2025-05-29","7.25","7.50"],["2025-07-31","7.00","7.25"],["2025-09-18","7.00","7.00"],["2025-11-20","6.75","7.00"],["2026-01-29","6.75","6.75"],["2026-03-26","6.75","6.75"],["2026-05-28","7.00","6.75"],["2026-07-23","7.00","7.00"],["2026-09-23","7.25","7.00"]]};
+const HISTORY=Object.entries(PAST).flatMap(([country,rows])=>rows.map(([date,a,p])=>({date,country,event:"Rate decision",actual:a+"%",previous:p+"%"})));
+const merge=j=>[...j,...HISTORY.filter(x=>!j.some(e=>e.country===x.country&&e.event===x.event&&e.date.slice(0,7)===x.date.slice(0,7))),...SCHEDULE.filter(x=>!j.some(e=>e.country===x.country&&e.event===x.event))].sort((a,b)=>a.date.localeCompare(b.date));
 let data=[];
 const load=()=>fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>data=merge(j)).catch(()=>{});
 load().then(()=>f.onchange&&f.onchange());
@@ -50,5 +59,26 @@ const m=Math.floor(hit.left/60),sec=String(hit.left%60).padStart(2,"0");
 cd.textContent=`${hit.e.country} ${hit.e.event.toLowerCase()}: `+(hit.left>0?`${m}:${sec}`:"awaiting figure");
 if(hit.left<=0&&Math.floor(now/1000)%30===0)load().then(()=>f.onchange&&f.onchange());
 },1000);
+</script>
+<dialog id="dlg"><h2 id="ttl"></h2><div id="plot"></div><p><button onclick="dlg.close()">Close</button></p></dialog>
+<script>
+list.addEventListener("click",ev=>{
+const row=ev.target.closest("#list > div");if(!row)return;
+const country=row.querySelector("b").textContent, rate=row.textContent.includes("Rate decision");
+const pts=data.filter(e=>e.country===country&&e.actual&&(rate?e.event==="Rate decision":e.event.startsWith("Inflation")&&!e.event.includes("average")))
+.map(e=>({t:Date.parse((e.date.length===7?e.date+"-01":e.date)),v:parseFloat(e.actual)})).sort((a,b)=>a.t-b.t);
+ttl.textContent=country+(rate?": policy rate (%)":": monthly inflation (%)");
+if(pts.length<2)plot.textContent="Not enough data for a chart yet.";
+else{
+const t0=pts[0].t,t1=pts.at(-1).t,lo=Math.min(0,...pts.map(p=>p.v)),hi=Math.ceil(Math.max(...pts.map(p=>p.v))/5)*5||5;
+const x=t=>40+(t-t0)/(t1-t0||1)*350, y=v=>190-(v-lo)/(hi-lo)*175;
+// a policy rate holds until it changes, so draw it as steps
+const path=pts.map((p,i)=>i===0?`M${x(p.t)},${y(p.v)}`:rate?`H${x(p.t)}V${y(p.v)}`:`L${x(p.t)},${y(p.v)}`).join("");
+const grid=[lo,(lo+hi)/2,hi].map(v=>`<line x1="40" x2="390" y1="${y(v)}" y2="${y(v)}" stroke="#c5ccda"/><text x="34" y="${y(v)+4}" text-anchor="end" font-size="11">${+v.toFixed(1)}</text>`).join("");
+const yr=t=>new Date(t).getFullYear();
+plot.innerHTML=`<svg viewBox="0 0 400 215" width="100%">${grid}<path d="${path}" fill="none" stroke="#1d5fb8" stroke-width="2"/><text x="40" y="210" font-size="11">${yr(t0)}</text><text x="390" y="210" font-size="11" text-anchor="end">${yr(t1)}</text></svg><p>Latest: ${pts.at(-1).v}%</p>`;
+}
+dlg.showModal();
+});
 </script>
 </body></html>
